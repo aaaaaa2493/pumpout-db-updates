@@ -11367,7 +11367,16 @@ data = {
 # 1067	Skill Up Zone: Danger Zone Twins	B.P.M
 # 1068	Skill Up Zone: Horse Mix	B.P.M
 # 1069	Skill Up Zone: Witch Core	B.P.M
-# 1070 Skill Up Zone: B.P.M Collection 3 (Pumptris) - pumpout 862
+# The four B.P.M. Collection mixes entered the regular Arcade catalog in Fiesta 2 v1.50.
+"10__BPM_Collection_3":
+{
+	title: "B.P.M. Collection 3 (Pumptris)", artist: "BanYa Production & BPM", channel: ORIGINAL, bpm: "153",
+	arcadeID: "1070",
+	pumpoutID: 862,
+
+	Fiesta2: "@1.50 S19",
+},
+
 # 1071	Skill Up Zone: Monkey-rang	B.P.M
 # 1072	Skill Up Zone: Whimera	B.P.M
 # 1073	Skill Up Zone: Trato X-4	B.P.M
@@ -11382,15 +11391,38 @@ data = {
 # 1082	Skill Up Zone: KM Pop Mix	B.P.M
 # 1083	Skill Up Zone: Final Danger Sticks	B.P.M
 # 1084	Skill Up Zone: To.Jam.Fa	B.P.M
-# 1085	Skill Up Zone: B.P.M Collection 2 (Solitaries)	B.P.M - pumpout 861
+"10__BPM_Collection_2":
+{
+	title: "B.P.M. Collection 2 (Solitaries)", artist: "BanYa & BPM", channel: ORIGINAL, bpm: "136",
+	arcadeID: "1085",
+	pumpoutID: 861,
+
+	Fiesta2: "@1.50 S18",
+},
+
 # 1086	Skill Up Zone: Amadeustreme	B.P.M
-# 1087	Skill Up Zone: B.P.M Collection 1 (Auditions)	B.P.M - pumpout 860
+"10__BPM_Collection_1":
+{
+	title: "B.P.M. Collection 1 (Auditions)", artist: "BanYa & BPM", channel: ORIGINAL, bpm: "130.5",
+	arcadeID: "1087",
+	pumpoutID: 860,
+
+	Fiesta2: "@1.50 S15",
+},
+
 # 1088	Skill Up Zone: Pumpster Zone 2-1	B.P.M
 # 1089	Skill Up Zone: Hamera	B.P.M
 # 1090	Skill Up Zone: Bee-Mera	B.P.M
 # 1091	Skill Up Zone: World Pop Mix	B.P.M
 # 1092	Skill Up Zone: Ladimera	B.P.M
-# 1093	Skill Up Zone: B.P.M Collection 4 (etc. Mix)	B.P.M - pumpout 863
+"10__BPM_Collection_4":
+{
+	title: "B.P.M. Collection 4 (etc. Mix)", artist: "BanYa & BPM", channel: ORIGINAL, bpm: "0",  # Unknown in Pumpout.
+	arcadeID: "1093",
+	pumpoutID: 863,
+
+	Fiesta2: "@1.50 S17",
+},
 
 
 "10__Tepris":
