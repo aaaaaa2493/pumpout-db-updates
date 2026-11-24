@@ -38,6 +38,9 @@ Zero_ = 'Zero_'
 Exceed2 = 'Exceed2'
 Exceed2_ = 'Exceed2_'
 Exceed = 'Exceed'
+Prex3 = 'Prex3'
+Extra = 'Extra'
+First = '1st'
 
 KPOP = 'KPOP'
 ORIGINAL = 'ORIGINAL'
@@ -12099,7 +12102,7 @@ data = {
 
 "0F__J_Knows_That_Old_Bong":
 {
-	title: "J Knows That Old Bong", artist: "BanYa Production", bpm: "130", duration: REMIX,
+	title: "J Knows That Old Bong", artist: "BanYa Production", channel: ORIGINAL, bpm: "130", duration: REMIX,
 	arcadeID: "F42",
 	pumpoutID: "",
 
@@ -12265,7 +12268,7 @@ data = {
 	arcadeID: "F57",
 	pumpoutID: "",
 
-	NXA_: ["", "6", "", "6", ""],
+	NXA_: ["", "6", "14", "6", ""],
 },
 
 
@@ -12631,7 +12634,7 @@ data = {
 
 "0E__Its_My_Business":
 {
-	title: "It's My Business", artist: "Taiji Boys", bpm: "200",
+	title: "It's My Business", artist: "Taiji Boys", channel: KPOP, bpm: "200",
 	arcadeID: "E14",
 	pumpoutID: "",
 
@@ -12667,7 +12670,7 @@ data = {
 
 "0E__Astral_Song":
 {
-	title: "Astral Song", artist: "Crying Nut", bpm: "~190",
+	title: "Astral Song", artist: "Crying Nut", channel: KPOP, bpm: "~190",
 	arcadeID: "E17",
 	pumpoutID: "",
 
@@ -12725,7 +12728,7 @@ data = {
 
 "0E__Come_Back_Home":
 {
-	title: "Come Back Home", artist: "Taiji Boys", bpm: "93",
+	title: "Come Back Home", artist: "Taiji Boys", channel: KPOP, bpm: "93",
 	arcadeID: "E21",
 	pumpoutID: "",
 
@@ -12736,7 +12739,7 @@ data = {
 
 "0E__Feel_the_Soul":
 {
-	title: "Feel the Soul", artist: "Seo Taiji", bpm: "93.54",
+	title: "Feel the Soul", artist: "Seo Taiji", channel: KPOP, bpm: "93.54",
 	arcadeID: "E22",
 	pumpoutID: "",
 
@@ -12883,7 +12886,7 @@ data = {
 
 "0E__Tell_Me":
 {
-	title: "", artist: "Wonder Girls", channel: KPOP, bpm: "127",
+	title: "Tell Me", artist: "Wonder Girls", channel: KPOP, bpm: "127",
 	arcadeID: "E31",
 	pumpoutID: "",
 
@@ -13050,7 +13053,7 @@ data = {
 
 "0E__Come_Back_Home__FULL":
 {
-	title: "Come Back Home  [FULL]", artist: "Taiji Boys", bpm: "93",
+	title: "Come Back Home  [FULL]", artist: "Taiji Boys", channel: KPOP, bpm: "93",
 	arcadeID: "E72",
 	pumpoutID: "",
 
@@ -14381,7 +14384,7 @@ data = {
 
 "0B__Drunken_in_Melody":
 {
-	title: "Drunken in Melody", artist: "Eun Ji Won", bpm: "94",
+	title: "Drunken in Melody", artist: "Eun Ji Won", channel: KPOP, bpm: "94",
 	arcadeID: "B05",
 	pumpoutID: "",
 
@@ -15464,6 +15467,7 @@ data = {
 	NXA: ["3", "6", "", "5", ""],
 	NX2: ["2", "5", "", "5", ""],
 	NX: ["*1", "*2.5", "", "*2.5", ""],
+	Extra: ["2", "4", "", "4", ""],
 },
 
 
@@ -16437,6 +16441,7 @@ data = {
 	NX: ["*1", "*2.5", "*5.5", "*3", "*6.5"],
 	Exceed2: ["2", "5", "10", "6", "11"],
 	Exceed: ["2", "5", "10", "5", "11"],
+	Prex3: ["", "", "3", "4", "??"],
 },
 
 
@@ -17183,6 +17188,7 @@ data = {
 	NX: ["*0.5", "", "", "", "*6.5"],
 	Zero: ["1", "", "", "", "11"],
 	Exceed2: ["1", "", "", "", ""],
+	First: ["1", "", "", "", ""],
 },
 
 
