@@ -12948,7 +12948,6 @@ data = {
 	arcadeID: "E53",
 	pumpoutID: 599,
 
-	NXA_: ["", "8", "16", "9", "17"],
 	NX2_: ["5", "9", "17", "7", "19"],
 },
 
@@ -12976,7 +12975,7 @@ data = {
 
 "0E__Astral_Song__FULL":
 {
-	title: "Astral Song  [FULL]", artist: "Crying Nut", bpm: "??? (~190)", duration: REMIX,
+	title: "Astral Song  [FULL]", artist: "Crying Nut", channel: KPOP, bpm: "??? (~190)", duration: REMIX,
 	arcadeID: "E56",
 	pumpoutID: "",
 
@@ -13033,7 +13032,7 @@ data = {
 
 "0E__Its_My_Business__FULL":
 {
-	title: "It's My Business  [FULL]", artist: "Taiji Boys", bpm: "200",
+	title: "It's My Business  [FULL]", artist: "Taiji Boys", channel: KPOP, bpm: "200",
 	arcadeID: "E70",
 	pumpoutID: "",
 
@@ -13064,7 +13063,7 @@ data = {
 
 "0E__Feel_the_Soul__FULL":
 {
-	title: "Feel the Soul  [FULL]", artist: "Seo Taiji", bpm: "187.08",
+	title: "Feel the Soul  [FULL]", artist: "Seo Taiji", channel: KPOP, bpm: "187.08",
 	arcadeID: "E73",
 	pumpoutID: "",
 
@@ -15320,7 +15319,7 @@ data = {
 
 "09__Circus_Magic":
 {
-	title: "Circus Magic", artist: "Crying Nut", bpm: "141", fromMix: "Extra",
+	title: "Circus Magic", artist: "Crying Nut", channel: KPOP, bpm: "141", fromMix: "Extra",
 	arcadeID: "902",
 	pumpoutID: "",
 

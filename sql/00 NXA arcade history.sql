@@ -655,6 +655,12 @@ FROM _nxa_chart_fix f CROSS JOIN _nxa_version v
 JOIN operation o ON o.internalTitle = 'INSERT'
 WHERE f.addEvents AND v.key = 'NXA';
 
+INSERT INTO chartVersion (chartId, versionId, operationId, internalDescription)
+SELECT f.chartId, v.versionId, o.operationId, NULL
+FROM _nxa_chart_fix f JOIN _nxa_version v ON v.key = 'Fiesta'
+JOIN operation o ON o.internalTitle = 'DELETE'
+WHERE f.addEvents AND f.code IN ('F35', 'F61');
+
 INSERT INTO chartRatingVersion (chartRatingId, chartId, versionId)
 SELECT f.chartRatingId, f.chartId, v.versionId
 FROM _nxa_chart_fix f CROSS JOIN _nxa_version v
