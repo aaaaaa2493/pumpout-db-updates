@@ -16,6 +16,7 @@
 -- NXA unlock guide: https://github.com/pumpitupdev/piu-game-docs/blob/main/game/guide/nxa.pdf
 -- Forever Love S1: 1st Easy https://youtu.be/xwkdE9Z1zE4 and NXA Normal https://youtu.be/k5kg40zgn9Y
 -- F41 unlock conditions: https://youtu.be/6Qt_tYXVqWo and https://youtu.be/WMT_hvfkyoA
+-- F57 Crazy unlock (VKIM): https://youtu.be/sKFApZ1lodk
 -- Cards: https://pumpout2020.anyhowstep.com/img/card/ and local assets.
 -- Astral Song BPM: https://github.com/thedaryen/PIU-Simfiles/blob/main/05%20-%20NX~NX2/%281%29%20E17%20-%20Astral%20Song/E17%20-%20Astral%20Song.ssc
 -- Chart credits (Step Artist): https://www.youtube.com/@vkimroyal and BOSS_PIUVN Pump It Up Team.
@@ -157,6 +158,7 @@ INSERT INTO _nxa_history VALUES
     ('919', 'Premiere 3', 'DELETE', NULL),
     ('919', 'NX',         'REVIVE', NULL),
     ('D24', 'NXA',        'DELETE', 'NXA: WorldMax only'),
+    ('E18', 'NXA',        'EXISTS', NULL),
     ('E55', 'NXA',        'DELETE', NULL);
 
 -- Fiesta v1.01 is the first Fiesta version in the database.
@@ -301,7 +303,7 @@ WITH states AS (
 SELECT s.code, s.versionId, s.position, k.key AS slot, o.difficultyTitle
 FROM states s CROSS JOIN _nxa_slot k
 LEFT JOIN _nxa_observed o ON o.code = s.code AND o.release = s.snapshot AND o.slot = k.key
-                         AND s.operationTitle IN ('INSERT', 'REVIVE');
+                         AND s.operationTitle IN ('INSERT', 'REVIVE', 'EXISTS');
 
 CREATE TEMP TABLE _nxa_chart_event AS
 WITH transitions AS (
@@ -352,9 +354,7 @@ WHERE k.code IN ('E31', 'E77') AND v.key = 'NXA'
 UNION ALL
 SELECT code, slot, versionId, 'UNLOCK REQUIRED', 'INSERT'
 FROM _nxa_chart_keys
-WHERE code IN ('E18', 'F36', 'F39', 'F42', 'F45', 'F62', 'F63')
-   OR code = 'F41'
-   OR (code = 'F57' AND slot IN ('H', 'FS'))
+WHERE code IN ('E18', 'F36', 'F39', 'F41', 'F42', 'F45', 'F57', 'F62', 'F63')
 UNION ALL
 SELECT k.code, k.slot, v.versionId, 'UNLOCK REQUIRED', 'DELETE'
 FROM _nxa_chart_keys k CROSS JOIN _nxa_version v
@@ -363,7 +363,7 @@ UNION ALL
 SELECT k.code, k.slot, v.versionId, 'UNLOCK REQUIRED', 'DELETE'
 FROM _nxa_chart_keys k CROSS JOIN _nxa_version v
 WHERE v.key = 'Fiesta'
-  AND (k.code = 'F41' OR (k.code = 'F57' AND k.slot IN ('H', 'FS')))
+  AND k.code IN ('F41', 'F57')
 UNION ALL
 SELECT k.code, k.slot, v.versionId, k.labelTitle, 'DELETE'
 FROM _nxa_chart_keys k CROSS JOIN _nxa_version v
@@ -568,14 +568,29 @@ SELECT c.chartId, e.versionId, o.operationId,
        CASE WHEN e.operationTitle = 'INSERT' THEN
            CASE WHEN e.code = 'E18' THEN 'USB unlock.'
                 WHEN e.code = 'F41' AND e.slot = 'C' THEN 'Unlock condition: Reach 10% in Arcade Station.'
-                WHEN e.code = 'F41' AND e.slot IN ('H', 'FS')
-                THEN 'Unlock condition: Spend a total of 1,050 mileage on this remix in Special Zone.'
-                WHEN e.code = 'F57' AND e.slot IN ('H', 'FS')
+                 WHEN e.code = 'F41' AND e.slot IN ('H', 'FS')
+                 THEN 'Unlock condition: Spend a total of 1,050 mileage on this remix in Special Zone.'
+                 WHEN e.code = 'F57' AND e.slot = 'C'
+                 THEN 'Unlock condition: Reach 30% in World Max.'
+                 WHEN e.code = 'F57' AND e.slot IN ('H', 'FS')
                 THEN 'Unlock condition: Clear [City of Parafora Psychi] mission in World Max.' END
        END
 FROM _nxa_chart_ids c JOIN _nxa_chart_event e USING (code, slot)
 LEFT JOIN operation o ON o.internalTitle = e.operationTitle
 WHERE e.operationTitle IS NOT NULL;
+
+-- No Despair and Solitary 1.5 no longer need USB in NXA.
+INSERT INTO chartVersion (chartId, versionId, operationId, internalDescription)
+SELECT e.chartId, v.versionId, o.operationId, NULL
+FROM chartVersion e JOIN chart c USING (chartId)
+JOIN songGameIdentifier g USING (songId)
+JOIN _nxa_version nx2 ON nx2.key = 'NX2' AND nx2.versionId = e.versionId
+JOIN _nxa_version v ON v.key = 'NXA'
+JOIN operation o ON o.internalTitle = 'EXISTS'
+WHERE g.gameIdentifier IN ('E01', 'E18') AND e.internalDescription = 'USB unlock.'
+  AND NOT EXISTS (
+      SELECT 1 FROM chartVersion n WHERE n.chartId = e.chartId AND n.versionId = v.versionId
+  );
 
 INSERT INTO chartRating (chartRatingId, chartId, modeId, difficultyId)
 SELECT (SELECT max(chartRatingId) FROM chartRating)

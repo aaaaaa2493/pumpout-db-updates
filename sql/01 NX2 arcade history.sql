@@ -12,7 +12,10 @@
 -- Chart credits: VKIM and BOSS_PIUVN video descriptions; JKD's own list:
 -- https://m.blog.naver.com/pumpddr1/220106010463
 -- Turbo Remix Double debut: https://m.namu.moe/w/펌프%20잇%20업%202nd#s-2.1, https://youtu.be/y-3HDYatxKs
+-- Turbo Remix Single/Hard rating history: https://youtu.be/rQFkIsUo6uU
 -- NX2 unlocks for So and Monkey Fingers Full: https://youtu.be/CfXikMLcPz4, https://youtu.be/CUDmBtTPpfM
+-- Fire (D29 / ED29) was mission-only in NX and selectable only as Another in NX2:
+-- https://youtu.be/fUjjee_1GmU?t=1265; credits: https://youtu.be/yrE5_-V4X5I, https://youtu.be/udLXE6YDUeM, https://youtu.be/91ax9cjxIwI
 -- Chart revisions: https://youtu.be/9F9i4IonyTw, https://youtu.be/lN7VDFtgbZk,
 -- https://youtu.be/afizZfxWW_c, https://youtu.be/K1WC_CsHBb0
 -- Apply once after 00: sqlite3 -bail DATABASE < FILE
@@ -89,6 +92,7 @@ INSERT INTO _nx2_track VALUES
     ('D20',  'My Brother Is Street Singer',       'Arcade',    'K-POP',          129, 'NX',       '["Park Hyang Lim","Yahpp"]'),
     ('D21',  'So',                                'Arcade',    'K-POP',          138, 'NX',       '["Typhoon"]'),
     ('D22',  'Hold the Line',                     'Arcade',    'K-POP',          126, 'NX',       '["Cho PD","Brown Eyed Girls"]'),
+    ('D29',  'Fire',                              'Arcade',    'ORIGINAL',       136, 'NX2',      '["Yahpp"]'),
     ('D33',  'Pop House Remix',                   'Remix',     'WORLD MUSIC',  130.5, 'NX',       '["Kristeen","Scoop","Fresno"]'),
     ('D38',  'U Inside My Dim Memory',            'Full Song', 'K-POP',          118, 'NX',       '["Hyun Jin Young","Yahpp"]'),
     ('D39',  'Fire',                              'Full Song', 'ORIGINAL',       136, 'NX',       '["Yahpp"]'),
@@ -143,6 +147,7 @@ INSERT INTO _nx2_title VALUES
     ('D20',  'Korean', '오빠는 풍각쟁이야'),
     ('D21',  'Korean', '그래서'),
     ('D22',  'Korean', '홀드 더 라인'),
+    ('D29',  'Korean', '불놀이야'),
     ('D33',  'Korean', '팝 하우스 믹스'),
     ('D38',  'Korean', '흐린 기억속의 그대'),
     ('D39',  'Korean', '불놀이야'),
@@ -167,7 +172,29 @@ INSERT INTO _nx2_title VALUES
     ('E99',  'Korean', '탈도');
 
 -- E56's Full Song BPM is not known; Pump Haven estimates ~190.
--- B30, B53/119, B55/221 and C42 are earlier codes for the four DB/DC remixes.
+-- Pump Haven H1, H2 and H3 use different codes for the same four remixes.
+CREATE TEMP TABLE _nx2_code_event(
+    code TEXT NOT NULL, gameIdentifier TEXT NOT NULL, versionKey TEXT NOT NULL, operationTitle TEXT NOT NULL,
+    PRIMARY KEY (code, gameIdentifier, versionKey)
+);
+INSERT INTO _nx2_code_event VALUES
+    ('DB30', 'B30',  'Exceed 2', 'INSERT'),
+    ('DB30', 'B30',  'NX',       'DELETE'),
+    ('DB30', 'DB30', 'NX',       'INSERT'),
+    ('DB53', '119',  '1st',      'INSERT'),
+    ('DB53', '119',  'Exceed 2', 'DELETE'),
+    ('DB53', 'B53',  'Exceed 2', 'INSERT'),
+    ('DB53', 'B53',  'NX',       'DELETE'),
+    ('DB53', 'DB53', 'NX',       'INSERT'),
+    ('DB55', '221',  '2nd',      'INSERT'),
+    ('DB55', '221',  'Exceed 2', 'DELETE'),
+    ('DB55', 'B55',  'Exceed 2', 'INSERT'),
+    ('DB55', 'B55',  'NX',       'DELETE'),
+    ('DB55', 'DB55', 'NX',       'INSERT'),
+    ('DC42', 'C42',  'Zero',     'INSERT'),
+    ('DC42', 'C42',  'NX',       'DELETE'),
+    ('DC42', 'DC42', 'NX',       'INSERT');
+
 CREATE TEMP TABLE _nx2_guard(missingPrerequisite INTEGER NOT NULL, duplicateCode INTEGER NOT NULL);
 CREATE TEMP TRIGGER _nx2_stop BEFORE INSERT ON _nx2_guard
 BEGIN
@@ -178,9 +205,14 @@ BEGIN
 END;
 INSERT INTO _nx2_guard
 SELECT NOT EXISTS (SELECT 1 FROM songGameIdentifier WHERE gameIdentifier = 'F57'),
-       EXISTS (SELECT 1 FROM songGameIdentifier g WHERE upper(g.gameIdentifier) IN
-               (SELECT code FROM _nx2_track UNION ALL SELECT 'B30' UNION ALL SELECT 'B53' UNION ALL
-                SELECT '119' UNION ALL SELECT 'B55' UNION ALL SELECT '221' UNION ALL SELECT 'C42'));
+       EXISTS (
+           SELECT 1 FROM songGameIdentifier g
+           WHERE upper(g.gameIdentifier) IN (
+               SELECT code FROM _nx2_track
+               UNION SELECT gameIdentifier FROM _nx2_code_event
+               UNION SELECT 'ED29'
+           )
+       );
 DROP TABLE _nx2_guard;
 
 CREATE TEMP TABLE _nx2_history(code TEXT NOT NULL, versionKey TEXT NOT NULL, operationTitle TEXT NOT NULL,
@@ -349,6 +381,7 @@ VALUES
     ('D20',  'NX2',    2,    5,   11,    3,   13, NULL, NULL, NULL, NULL, NULL, NULL),
     ('D21',  'NX2',    1,    6,   12,    2,   12,   12,   13,   15,   14,   16, NULL),
     ('D22',  'NX2',    2,    4,   12,    4,   14, NULL, NULL, NULL, NULL, NULL, NULL),
+    ('D29',  'NX2', NULL, NULL, NULL, NULL, NULL, NULL,   12,   15,   13,   15, NULL),
     ('D33',  'NX2', NULL,    8,   15, NULL,   16, NULL, NULL, NULL, NULL, NULL, NULL),
     ('D38',  'NX2', NULL,    9,   15,   10,   19, NULL, NULL, NULL, NULL, NULL, NULL),
     ('D39',  'NX2', NULL, NULL,   19, NULL,   20, NULL, NULL, NULL, NULL, NULL, NULL),
@@ -373,9 +406,11 @@ VALUES
     ('E99',  'NX2',    3,    6,   10,    4,   17, NULL, NULL, NULL, NULL, NULL, NULL);
 
 CREATE TEMP VIEW _nx2_observed AS
+-- Turbo Remix's early Single is the same chart as its later Hard.
 -- Later revisions of the same slot are separate only where a pattern change is documented.
 SELECT x.code, x.versionKey,
        CASE
+           WHEN x.code = 'DB53' AND x.key = 'R' THEN 'H'
            WHEN x.code = 'A18' AND x.key = 'FS' AND x.versionKey IN ('Zero', 'NX', 'NX2') THEN 'FS2'
            WHEN x.code = 'DB53' AND x.key = 'C' AND x.versionKey = 'Zero' THEN 'C2'
            WHEN x.code = 'DB53' AND x.key = 'C' AND x.versionKey IN ('NX', 'NX2') THEN 'C3'
@@ -469,6 +504,10 @@ INSERT INTO _nx2_unlock VALUES
     ('D21', 'AC', 'NX2', 'Unlock condition: Clear [Factory] in Morigin.'),
     ('D21', 'AF', 'NX2', 'Unlock condition: Clear [Factory] in Morigin.'),
     ('D21', 'AM', 'NX2', 'Unlock condition: Enter 55755595 at the Mystery Box in Morigin.'),
+    ('D29', 'AH', 'NX2', 'Unlock condition: Clear [Non-Powerful 6] in Harena.'),
+    ('D29', 'AC', 'NX2', 'Unlock condition: Clear [* Ehwa] in Mirtain.'),
+    ('D29', 'AF', 'NX2', 'Unlock condition: Reach 5% in World Max.'),
+    ('D29', 'AM', 'NX2', 'Unlock condition: Clear [??? (May Remix)] in Prue Ocean.'),
     ('E51', 'H',  'NX2', 'Unlock condition: Time unlock.'),
     ('E51', 'FS', 'NX2', 'Unlock condition: Time unlock.'),
     ('E53', 'N',  'NX2', 'Unlock condition: Exceed 10% in World Max.'),
@@ -489,7 +528,13 @@ INSERT INTO _nx2_unlock VALUES
     ('E73', 'C',  'NX2', 'Unlock condition: Reach 60% in World Max.');
 
 CREATE TEMP VIEW _nx2_chart_tags AS
-SELECT code,slot,versionId,labelTitle,'INSERT' AS operationTitle FROM _nx2_chart_keys WHERE labelTitle IS NOT NULL
+SELECT code,slot,versionId,labelTitle,'INSERT' AS operationTitle
+FROM _nx2_chart_keys
+WHERE labelTitle IS NOT NULL AND NOT (code = 'DB53' AND slot = 'H')
+UNION ALL
+SELECT k.code, k.slot, v.versionId, k.labelTitle, 'INSERT'
+FROM _nx2_chart_keys k JOIN _nx2_version v ON v.key = 'Exceed 2'
+WHERE k.code = 'DB53' AND k.slot = 'H'
 UNION ALL
 SELECT code,slot,versionId,'ANOTHER','INSERT' FROM _nx2_chart_keys WHERE another
 UNION ALL
@@ -539,10 +584,23 @@ INSERT INTO songGameIdentifier (songGameIdentifierId,songId,gameIdentifier)
 SELECT (SELECT max(songGameIdentifierId) FROM songGameIdentifier) + row_number() OVER (ORDER BY code),songId,code
 FROM _nx2_song_ids;
 
+INSERT INTO songGameIdentifier (songGameIdentifierId, songId, gameIdentifier)
+SELECT (SELECT max(songGameIdentifierId) FROM songGameIdentifier)
+       + row_number() OVER (ORDER BY e.gameIdentifier), t.songId, e.gameIdentifier
+FROM _nx2_song_ids t
+JOIN (SELECT DISTINCT code, gameIdentifier FROM _nx2_code_event WHERE code <> gameIdentifier) e USING (code);
+
 INSERT INTO songGameIdentifierVersion (songGameIdentifierId,versionId,operationId,internalDescription)
 SELECT g.songGameIdentifierId,t.debutVersionId,o.operationId,NULL
 FROM _nx2_song_ids t JOIN songGameIdentifier g ON g.songId = t.songId AND g.gameIdentifier = t.code
-JOIN operation o ON o.internalTitle = 'INSERT';
+JOIN operation o ON o.internalTitle = 'INSERT'
+WHERE NOT EXISTS (SELECT 1 FROM _nx2_code_event e WHERE e.code = t.code)
+UNION ALL
+SELECT g.songGameIdentifierId, v.versionId, o.operationId, NULL
+FROM _nx2_code_event e JOIN _nx2_song_ids t USING (code)
+JOIN songGameIdentifier g ON g.songId = t.songId AND g.gameIdentifier = e.gameIdentifier
+JOIN _nx2_version v ON v.key = e.versionKey
+JOIN operation o ON o.internalTitle = e.operationTitle;
 
 INSERT INTO songCategory (songCategoryId,songId,categoryId)
 SELECT (SELECT max(songCategoryId) FROM songCategory) + row_number() OVER (ORDER BY code),songId,categoryId
@@ -627,6 +685,7 @@ WITH credits(code, stepmakerTitle, slots) AS (
         ('D21',  'EHNE',               '["AN","AH","AC","AF","AM"]'),
         ('D22',  'WING',               '["N","H","C","FS"]'),
         ('D22',  'EHNE',               '["NM"]'),
+        ('D29',  'EHNE',               '["AH","AC","AM"]'),
         ('DC42', 'AHGOO',              '["C"]'),
         -- Explicit ANDAMIRO credits from the source descriptions.
         ('902',  'ANDAMIRO',           '["AM"]'),
@@ -648,12 +707,13 @@ WITH credits(code, stepmakerTitle, slots) AS (
         ('D12',  'ANDAMIRO',           '["AF"]'),
         ('D13',  'ANDAMIRO',           '["AC","AM"]'),
         ('D19',  'ANDAMIRO',           '["N"]'),
+        ('D29',  'ANDAMIRO',           '["AF"]'),
         ('D33',  'ANDAMIRO',           '["H","C","NM"]'),
         ('D38',  'ANDAMIRO',           '["H","C","FS","NM"]'),
         ('D39',  'ANDAMIRO',           '["C","NM"]'),
         ('D40',  'ANDAMIRO',           '["H","FS"]'),
         ('D43',  'ANDAMIRO',           '["H","C","FS","NM"]'),
-        ('DB53', 'ANDAMIRO',           '["H","C2","C3","R"]'),
+        ('DB53', 'ANDAMIRO',           '["H","C2","C3"]'),
         ('DC42', 'ANDAMIRO',           '["H","FS"]'),
         ('E56',  'ANDAMIRO',           '["H"]'),
         ('E58',  'ANDAMIRO',           '["H","C","NM"]'),
@@ -698,6 +758,24 @@ JOIN _nx2_version v USING (versionId)
 LEFT JOIN _nx2_unlock u ON u.code = e.code AND u.slot = e.slot AND u.versionKey = v.key
 LEFT JOIN operation o ON o.internalTitle = e.operationTitle
 WHERE e.operationTitle IS NOT NULL;
+
+-- Clear the NX World Tour text along with its unlock label in NX2.
+-- A chart that already has an NX2 event gets its description from that event.
+INSERT INTO chartVersion (chartId, versionId, operationId, internalDescription)
+SELECT c.chartId, v.versionId, o.operationId, NULL
+FROM _nx2_chart_ids c JOIN _nx2_unlock u USING (code, slot)
+JOIN _nx2_version v ON v.key = 'NX2'
+JOIN operation o ON o.internalTitle = 'EXISTS'
+WHERE u.versionKey = 'NX'
+  AND NOT EXISTS (
+      SELECT 1 FROM chartVersion e WHERE e.chartId = c.chartId AND e.versionId = v.versionId
+  )
+  AND u.description = (
+      SELECT CASE WHEN op.internalTitle <> 'DELETE' THEN e.internalDescription END
+      FROM chartVersion e JOIN _nx2_chain p USING (versionId) JOIN operation op USING (operationId)
+      WHERE e.chartId = c.chartId AND p.position < v.position
+      ORDER BY p.position DESC LIMIT 1
+  );
 
 INSERT INTO chartRating (chartRatingId,chartId,modeId,difficultyId)
 SELECT (SELECT max(chartRatingId) FROM chartRating) + row_number() OVER (ORDER BY x.chartId,x.difficultyTitle),
@@ -840,6 +918,7 @@ DROP TABLE _nx2_snapshot;
 DROP TABLE _nx2_slot;
 DROP TABLE _nx2_history;
 DROP TABLE _nx2_title;
+DROP TABLE _nx2_code_event;
 DROP TABLE _nx2_track;
 DROP TABLE _nx2_version;
 DROP TABLE _nx2_chain;
