@@ -42,6 +42,8 @@ Exceed = 'Exceed'
 Prex3 = 'Prex3'
 # Premiere 3: Normal, Hard, Crazy, Full Double, blank (no Nightmare), Half-Double.
 Premiere3 = 'Premiere3'
+# PREX 2: Normal, Hard, Crazy, Double.
+Prex2 = 'Prex2'
 Extra = 'Extra'
 First = '1st'
 
@@ -15335,7 +15337,14 @@ data = {
 # \9 - Extra
 
 
-# 901	Flower of Night	People Crew
+"09__Flower_of_Night":
+{
+	title: "Flower of Night", artist: "People Crew", channel: KPOP, bpm: "120.9", fromMix: "Extra",
+	arcadeID: "901",
+	pumpoutID: "",
+
+	Prex2: ["3", "5", "", "5"],
+},
 
 
 "09__Circus_Magic":
@@ -15353,9 +15362,34 @@ data = {
 },
 
 
-# 903	Move Your Head	Tin Tin Five
-# 904	Trash Man	N.Ex.T
-# 905	Funky Jockey	B.O.K
+"09__Move_Your_Head":
+{
+	title: "Move Your Head", artist: "Tin Tin Five", channel: KPOP, bpm: "143", fromMix: "Extra",
+	arcadeID: "903",
+	pumpoutID: "",
+
+	Prex2: ["5", "6", "", "6"],
+},
+
+
+"09__Trash_Man":
+{
+	title: "Trash Man", artist: "N.EX.T", channel: KPOP, bpm: "174.6", fromMix: "Extra",
+	arcadeID: "904",
+	pumpoutID: "",
+
+	Prex2: ["", "", "8", ""],
+},
+
+
+"09__Funky_Jockey":
+{
+	title: "Funky Jockey", artist: "B.O.K", channel: KPOP, bpm: "116.9", fromMix: "Extra",
+	arcadeID: "905",
+	pumpoutID: "",
+
+	Prex2: ["4", "6", "", "6"],
+},
 
 
 "09__Starian":
@@ -15375,11 +15409,28 @@ data = {
 	Exceed2: ["", "6", "12", "7", ""],
 	Exceed: ["", "5", "12", "5", ""],
 	Prex3: ["", "6", "8", "7", "", ""],
+	Prex2: ["", "6", "", "7"],
 },
 
 
-# 907	Big Money	X-Teen
-# 908	Wayo Wayo	O.P.P.A
+"09__Big_Money":
+{
+	title: "Big Money", artist: "X-Teen", channel: KPOP, bpm: "109.9", fromMix: "Extra",
+	arcadeID: "907",
+	pumpoutID: "",
+
+	Prex2: ["5", "5", "", "4"],
+},
+
+
+"09__Wayo_Wayo":
+{
+	title: "Wayo Wayo", artist: "O.P.P.A", channel: KPOP, bpm: "148", fromMix: "Extra",
+	arcadeID: "908",
+	pumpoutID: "",
+
+	Prex2: ["4", "6", "", "4"],
+},
 
 
 "09__Mistake":
@@ -15395,6 +15446,7 @@ data = {
 	NXA: ["1", "6", "", "6", "12"],
 	NX2: ["1", "6", "", "6", "13"],
 	NX: ["*0.5", "*3", "", "*3", ""],
+	Prex2: ["1", "5", "", "4"],
 },
 
 
@@ -15406,6 +15458,7 @@ data = {
 
 	Zero: ["3", "5", "12", "5", "13"],
 	Exceed2: ["3", "5", "12", "5", "13"],
+	Prex2: ["2", "5", "", "4"],
 },
 
 
@@ -15429,10 +15482,18 @@ data = {
 	Exceed: ["", "", "10", "6", ""],
 	Prex3: ["", "", "7", "7", "", ""],
 	Premiere3: ["", "", "7", "7", "", ""],
+	Prex2: ["", "", "7", "7"],
 },
 
 
-# 912	Holiday	F2 Original
+"09__Holiday":
+{
+	title: "Holiday", artist: "F2 Original", channel: ORIGINAL, bpm: "190", fromMix: "Extra",
+	arcadeID: "912",
+	pumpoutID: "",
+
+	Prex2: ["", "", "9", "9"],
+},
 
 
 "09__Can_Can":
@@ -15450,10 +15511,18 @@ data = {
 	Exceed2: ["", "", "12", "", "14"],
 	Exceed: ["", "", "12", "", "15"],
 	Prex3: ["", "", "8", "7", "", ""],
+	Prex2: ["", "", "10", "10"],
 },
 
 
-# 914	Wish You Could Find	Yu Seung Jun
+"09__Wish_You_Could_Find":
+{
+	title: "Wish You Could Find", artist: "Yu Seung Jun", channel: KPOP, bpm: "118", fromMix: "Extra",
+	arcadeID: "914",
+	pumpoutID: "",
+
+	Prex2: ["3", "5", "", "6"],
+},
 
 
 "09__Loner":
@@ -15467,6 +15536,7 @@ data = {
 	Exceed2: ["", "6", "10", "7", ""],
 	Exceed: ["", "6", "10", "6", ""],
 	Prex3: ["", "8", "5", "9", "", ""],
+	Prex2: ["", "8", "6", "6"],
 },
 
 
@@ -15479,11 +15549,28 @@ data = {
 	Exceed: ["3", "6", "10", "6", ""],
 	Prex3: ["3", "6", "5", "7", "", ""],
 	Premiere3: ["3", "6", "5", "6", "", ""],
+	Prex2: ["3", "6", "5", "6"],
 },
 
 
-# 917	Out of the Ring	Deux
-# 918	Blind Faith	O-24
+"09__Out_of_the_Ring":
+{
+	title: "Out of the Ring", artist: "Deux", channel: KPOP, bpm: "115", fromMix: "Extra",
+	arcadeID: "917",
+	pumpoutID: "",
+
+	Prex2: ["2", "4", "", "4"],
+},
+
+
+"09__Blind_Faith":
+{
+	title: "Blind Faith", artist: "O-24", channel: KPOP, bpm: "96", fromMix: "Extra",
+	arcadeID: "918",
+	pumpoutID: "",
+
+	Prex2: ["4", "5", "", "5"],
+},
 
 
 "09__Lazenca_Save_Us":
@@ -15495,11 +15582,19 @@ data = {
 	NXA: ["3", "6", "", "5", ""],
 	NX2: ["2", "5", "", "5", ""],
 	NX: ["*1", "*2.5", "", "*2.5", ""],
+	Prex2: ["2", "4", "", "5"],
 	Extra: ["2", "4", "", "4", ""],
 },
 
 
-# 920	Ferry Boat	DJ DOC
+"09__Ferry_Boat":
+{
+	title: "Ferry Boat", artist: "DJ DOC", channel: KPOP, bpm: "135", fromMix: "Extra",
+	arcadeID: "920",
+	pumpoutID: "",
+
+	Prex2: ["5", "5", "", "5"],
+},
 
 
 "09__Pierrot":
@@ -15512,6 +15607,7 @@ data = {
 	Exceed: ["2", "5", "11", "5", "12"],
 	Prex3: ["1", "5", "8", "5", "??", ""],
 	Premiere3: ["1", "5", "", "5", "", ""],
+	Prex2: ["1", "5", "", "5"],
 },
 
 
@@ -15540,6 +15636,7 @@ data = {
 	Exceed2: ["", "7", "15", "8", "21"],
 	Exceed: ["", "6", "14", "7", "19"],
 	Prex3: ["", "9", "7", "10", "", ""],
+	Prex2: ["", "9", "9", "7"],
 },
 
 
@@ -15951,6 +16048,7 @@ data = {
 	Exceed: ["2", "5", "12", "6", "16"],
 	Prex3: ["3", "5", "7", "7", "??", "8"],
 	Premiere3: ["3", "5", "7", "7", "", "8"],
+	Prex2: ["3", "5", "7", "7"],
 },
 
 
@@ -15970,6 +16068,7 @@ data = {
 	Fiesta2: "=",
 	FiestaEX: "=  @1.20 Sp3 Dp3  @1.51 S2 S8",
 	Fiesta: "S5 S11 S16 D17",
+	Prex2: ["3", "5", "6", "6"],
 },
 
 
@@ -15989,6 +16088,7 @@ data = {
 	Exceed: ["1", "4", "8", "5", ""],
 	Prex3: ["2", "3", "7", "4", "", "3"],
 	Premiere3: ["2", "3", "7", "4", "", "3"],
+	Prex2: ["2", "3", "7", "4"],
 },
 
 
@@ -16016,6 +16116,7 @@ data = {
 	Exceed: ["2", "6", "11", "5", ""],
 	Prex3: ["3", "8", "5", "6", "", "6"],
 	Premiere3: ["3", "8", "5", "6", "", "6"],
+	Prex2: ["3", "8", "5", "6"],
 },
 
 
@@ -16037,6 +16138,7 @@ data = {
 	Exceed: ["2", "5", "8", "5", ""],
 	Prex3: ["3", "6", "6", "6", "", "6"],
 	Premiere3: ["3", "6", "6", "6", "", "6"],
+	Prex2: ["3", "6", "6", "6"],
 },
 
 
@@ -16052,6 +16154,7 @@ data = {
 	Prime2: "=",
 	Fiesta2: "=",
 	FiestaEX: "S5 S7 S13 D8  @1.20 S19",
+	Prex2: ["2", "4", "4", "6"],
 },
 
 
@@ -16072,6 +16175,7 @@ data = {
 	Zero: ["2", "5", "12", "6", "15"],
 	Exceed2: ["2", "5", "12", "6", "15"],
 	Premiere3: ["2", "4", "8", "4", "", "2"],
+	Prex2: ["2", "4", "8", "4"],
 },
 
 
@@ -16094,6 +16198,7 @@ data = {
 	NX: ["*1.5", "*3", "*4.5", "*3", ""],
 	Zero: ["1", "4", "8", "5", ""],
 	Exceed2: ["1", "4", "8", "5", ""],
+	Prex2: ["1", "3", "4", "5"],
 },
 
 
@@ -16113,6 +16218,7 @@ data = {
 	NX2: ["4", "7", "8", "6", "13"],
 	Zero: ["4", "7", "8", "6", "13"],
 	Exceed2: ["4", "7", "8", "6", "14"],
+	Prex2: ["3", "5", "4", "2"],
 },
 
 
@@ -16128,6 +16234,7 @@ data = {
 	Prime2: "= -D12",
 	Fiesta2: "=",
 	FiestaEX: "S4 S6 S12 D7 D12",
+	Prex2: ["2", "5", "5", "5"],
 },
 
 
@@ -16155,6 +16262,7 @@ data = {
 	Exceed: ["3", "7", "14", "7", "18"],
 	Prex3: ["5", "8", "10", "8", "??", "9"],
 	Premiere3: ["5", "8", "10", "8", "", "9"],
+	Prex2: ["5", "8", "10", "8"],
 },
 
 
@@ -16183,6 +16291,7 @@ data = {
 	Exceed: ["4", "7", "12", "7", "20"],
 	Prex3: ["6", "9", "9", "10", "??", "10"],
 	Premiere3: ["6", "9", "9", "10", "", "10"],
+	Prex2: ["6", "9", "9", "10"],
 },
 
 
@@ -16200,6 +16309,7 @@ data = {
 	Fiesta2: "=",
 	FiestaEX: "=  @1.10 Dp3",
 	Fiesta: "S2 S4 S9",
+	Prex2: ["1", "2", "4", "5"],
 },
 
 
@@ -16221,6 +16331,7 @@ data = {
 	Exceed: ["3", "6", "8", "6", ""],
 	Prex3: ["4", "7", "3", "7", "", "7"],
 	Premiere3: ["4", "7", "3", "7", "", "7"],
+	Prex2: ["4", "7", "3", "7"],
 },
 
 
@@ -16236,6 +16347,7 @@ data = {
 	Prime2: "=",
 	Fiesta2: "=",
 	FiestaEX: "S3 S8 S13 D8  @1.30 S14",
+	Prex2: ["4", "5", "3", "4"],
 },
 
 
@@ -16254,6 +16366,7 @@ data = {
 	FiestaEX: "=",
 	Fiesta: "Sp3`nl S5`hd Dp5`fs  S18.new D19.new",
 	NX2: ["3", "5", "12", "3", ""],
+	Prex2: ["3", "5", "3", "3"],
 },
 
 
@@ -16271,6 +16384,7 @@ data = {
 	Fiesta2: "=",
 	FiestaEX: "= S9  @1.10 Dp4  @1.30 S13  @1.51 S2 S4 S6",
 	Fiesta: "Sp4 Dp7",
+	Prex2: ["2", "4", "7", "6"],
 },
 
 
@@ -16288,6 +16402,7 @@ data = {
 	Fiesta2: "=",
 	FiestaEX: "= S12  @1.10 Dp4  @1.30 S14 D15  @1.51 S2 S4 S6",
 	Fiesta: "Sp4 Dp6",
+	Prex2: ["3", "4", "5", "5"],
 },
 
 
@@ -16301,6 +16416,7 @@ data = {
 	Exceed: ["1", "4", "9", "5", ""],
 	Prex3: ["3", "5", "4", "5", "", "4"],
 	Premiere3: ["3", "5", "4", "5", "", "4"],
+	Prex2: ["3", "5", "4", "5"],
 },
 
 
@@ -16311,6 +16427,7 @@ data = {
 	pumpoutID: "",
 
 	Premiere3: ["1", "4", "2", "3", "", "3"],
+	Prex2: ["1", "4", "2", "3"],
 },
 
 
@@ -16324,17 +16441,88 @@ data = {
 	Exceed: ["1", "4", "11", "3", ""],
 	Prex3: ["3", "4", "6", "3", "", "4"],
 	Premiere3: ["3", "4", "6", "3", "", "4"],
+	Prex2: ["3", "4", "6", "3"],
 },
 
 
-# 722	Zzanga	Kim Gun Mo
-# 723	A Prison Without Bars	Park Jin Young
-# 724	A Whistle	CB Mass
-# 725	Gentleman Quality	CB Mass
-# 726	Run Away	To-Ya
-# 727	Swing Baby	Park Jin Young
-# 728	Temptation	Harisu
-# 729	Y	Kim Gun Mo
+"07__Zzanga":
+{
+	title: "Zzanga", artist: "Kim Gun Mo", channel: KPOP, bpm: "108 ~ 54 ~ 108", fromMix: "Rebirth",
+	arcadeID: "722",
+	pumpoutID: "",
+
+	Prex2: ["2", "6", "4", "5"],
+},
+
+
+"07__A_Prison_Without_Bars":
+{
+	title: "A Prison Without Bars", artist: "Park Jin Young", channel: KPOP, bpm: "120.2", fromMix: "Rebirth",
+	arcadeID: "723",
+	pumpoutID: "",
+
+	Prex2: ["3", "4", "5", "4"],
+},
+
+
+"07__A_Whistle":
+{
+	title: "A Whistle", artist: "C.B. Mass", channel: KPOP, bpm: "109", fromMix: "Rebirth",
+	arcadeID: "724",
+	pumpoutID: "",
+
+	Prex2: ["3", "3", "3", "4"],
+},
+
+
+"07__Gentleman_Quality":
+{
+	title: "Gentleman Quality", artist: "C.B. Mass", channel: KPOP, bpm: "104", fromMix: "Rebirth",
+	arcadeID: "725",
+	pumpoutID: "",
+
+	Prex2: ["4", "4", "6", "5"],
+},
+
+
+"07__Run_Away":
+{
+	title: "Run Away", artist: "To-Ya", channel: KPOP, bpm: "127.5", fromMix: "Rebirth",
+	arcadeID: "726",
+	pumpoutID: "",
+
+	Prex2: ["4", "5", "3", "5"],
+},
+
+
+"07__Swing_Baby":
+{
+	title: "Swing Baby", artist: "Park Jin Young", channel: KPOP, bpm: "100", fromMix: "Rebirth",
+	arcadeID: "727",
+	pumpoutID: "",
+
+	Prex2: ["2", "4", "9", "3"],
+},
+
+
+"07__Temptation":
+{
+	title: "Temptation", artist: "Harisu", channel: KPOP, bpm: "136.9", fromMix: "Rebirth",
+	arcadeID: "728",
+	pumpoutID: "",
+
+	Prex2: ["2", "5", "3", "5"],
+},
+
+
+"07__Y":
+{
+	title: "Y", artist: "Kim Gun Mo", channel: KPOP, bpm: "95", fromMix: "Rebirth",
+	arcadeID: "729",
+	pumpoutID: "",
+
+	Prex2: ["1", "3", "7", "3"],
+},
 
 
 "07__Perfect":
@@ -16348,11 +16536,28 @@ data = {
 	Exceed: ["1", "5", "10", "3", "13"],
 	Prex3: ["3", "5", "6", "4", "??", "5"],
 	Premiere3: ["3", "5", "6", "4", "", "5"],
+	Prex2: ["3", "5", "6", "4"],
 },
 
 
-# 731	Let's Boogie	Turtles
-# 732	My Best Day is Gone	Can
+"07__Lets_Boogie":
+{
+	title: "Let's Boogie", artist: "Turtles", channel: KPOP, bpm: "109", fromMix: "Rebirth",
+	arcadeID: "731",
+	pumpoutID: "",
+
+	Prex2: ["2", "6", "7", "5"],
+},
+
+
+"07__My_Best_Day_is_Gone":
+{
+	title: "My Best Day is Gone", artist: "Can", channel: KPOP, bpm: "115.8", fromMix: "Rebirth",
+	arcadeID: "732",
+	pumpoutID: "",
+
+	Prex2: ["4", "4", "8", "4"],
+},
 "07__The_Waves":
 {
 	title: "The Waves", artist: "UN", channel: KPOP, bpm: "138.1", fromMix: "Rebirth",
@@ -16360,6 +16565,7 @@ data = {
 	pumpoutID: "",
 
 	Premiere3: ["4", "5", "4", "4", "", "4"],
+	Prex2: ["4", "5", "4", "3"],
 },
 
 
@@ -16370,6 +16576,7 @@ data = {
 	pumpoutID: "",
 
 	Premiere3: ["4", "4", "5", "4", "", "4"],
+	Prex2: ["4", "4", "5", "4"],
 },
 
 
@@ -16395,6 +16602,7 @@ data = {
 	Exceed: ["4", "7", "14", "7", "18"],
 	Prex3: ["6", "8", "10", "12", "??", "9"],
 	Premiere3: ["6", "8", "10", "12", "", "9"],
+	Prex2: ["6", "8", "10", "12"],
 },
 
 
@@ -16420,6 +16628,7 @@ data = {
 	Exceed: ["3", "6", "13", "6", "15"],
 	Prex3: ["6", "8", "9", "8", "??", "7"],
 	Premiere3: ["6", "8", "9", "8", "", "7"],
+	Prex2: ["6", "8", "9", "8"],
 },
 
 
@@ -16463,6 +16672,7 @@ data = {
 	Fiesta: "S4`hd S15.new D17.new Sp2`nl Dp4`fs",
 	Exceed: ["2", "4", "9", "4", ""],
 	Prex3: ["2", "4", "6", "4", "", ""],
+	Prex2: ["2", "4", "6", "4"],
 },
 
 
@@ -16552,10 +16762,18 @@ data = {
 	Exceed: ["4", "6", "11", "6", "17"],
 	Prex3: ["5", "6", "8", "9", "??", ""],
 	Premiere3: ["5", "6", "8", "9", "", ""],
+	Prex2: ["5", "6", "8", "9"],
 },
 
 
-# 506	I Will Accept You	Park Ji Yoon
+"05__I_Will_Accept_You":
+{
+	title: "I Will Accept You", artist: "Park Ji Yoon", channel: KPOP, bpm: "99", fromMix: "Perfect",
+	arcadeID: "506",
+	pumpoutID: "",
+
+	Prex2: ["2", "3", "", "4"],
+},
 
 
 "05__Come_Back_to_Me":
@@ -16586,13 +16804,74 @@ data = {
 },
 
 
-# 509	I Know	Taiji Boys
-# 510	My Fantasy	Taiji Boys
-# 511	Unforgettable Memory	Taiji Boys
-# 512	Hayuga	Taiji Boys
-# 513	Certain Victory	Taiji Boys
-# 514	Ultramania	Seo Taiji
-# 515	Bonaccia	Nazca
+"05__I_Know":
+{
+	title: "I Know", artist: "Taiji Boys", channel: KPOP, bpm: "109.7", fromMix: "Perfect",
+	arcadeID: "509",
+	pumpoutID: "",
+
+	Prex2: ["1", "2", "3", "4"],
+},
+
+
+"05__My_Fantasy":
+{
+	title: "My Fantasy", artist: "Taiji Boys", channel: KPOP, bpm: "126.1", fromMix: "Perfect",
+	arcadeID: "510",
+	pumpoutID: "",
+
+	Prex2: ["3", "3", "3", "3"],
+},
+
+
+"05__Unforgettable_Memory":
+{
+	title: "Unforgettable Memory", artist: "Taiji Boys", channel: KPOP, bpm: "104.9", fromMix: "Perfect",
+	arcadeID: "511",
+	pumpoutID: "",
+
+	Prex2: ["2", "4", "8", "3"],
+},
+
+
+"05__Hayuga":
+{
+	title: "Hayuga", artist: "Taiji Boys", channel: KPOP, bpm: "104.7", fromMix: "Perfect",
+	arcadeID: "512",
+	pumpoutID: "",
+
+	Prex2: ["3", "4", "7", "5"],
+},
+
+
+"05__Certain_Victory":
+{
+	title: "Certain Victory", artist: "Taiji Boys", channel: KPOP, bpm: "176.2", fromMix: "Perfect",
+	arcadeID: "513",
+	pumpoutID: "",
+
+	Prex2: ["4", "4", "5", "5"],
+},
+
+
+"05__Ultramania":
+{
+	title: "Ultramania", artist: "Seo Taiji", channel: KPOP, bpm: "83", fromMix: "Perfect",
+	arcadeID: "514",
+	pumpoutID: "",
+
+	Prex2: ["2", "3", "7", "3"],
+},
+
+
+"05__Bonaccia":
+{
+	title: "Bonaccia", artist: "Nazca", channel: KPOP, bpm: "152", fromMix: "Perfect",
+	arcadeID: "515",
+	pumpoutID: "",
+
+	Prex2: ["2", "4", "4", "1"],
+},
 
 
 "05__Slam":
@@ -16617,6 +16896,7 @@ data = {
 	Exceed: ["3", "5", "12", "5", "17"],
 	Prex3: ["4", "6", "9", "6", "", ""],
 	Premiere3: ["4", "6", "9", "6", "", ""],
+	Prex2: ["4", "6", "9", "6"],
 },
 
 
@@ -16677,6 +16957,7 @@ data = {
 	Exceed: ["1", "4", "9", "3", ""],
 	Prex3: ["4", "3", "8", "4", "", ""],
 	Premiere3: ["4", "3", "8", "4", "", ""],
+	Prex2: ["4", "3", "8", "4"],
 },
 
 
@@ -16697,6 +16978,7 @@ data = {
 	Exceed: ["2", "5", "8", "6", ""],
 	Prex3: ["4", "4", "6", "6", "", ""],
 	Premiere3: ["4", "4", "6", "6", "", ""],
+	Prex2: ["4", "4", "6", "6"],
 },
 
 
@@ -16724,6 +17006,7 @@ data = {
 	Exceed: ["3", "5", "9", "6", ""],
 	Prex3: ["4", "7", "6", "8", "", ""],
 	Premiere3: ["4", "7", "6", "8", "", ""],
+	Prex2: ["4", "7", "6", "8"],
 },
 
 
@@ -16751,6 +17034,7 @@ data = {
 	Exceed: ["4", "7", "12", "10", "19"],
 	Prex3: ["4", "10", "10", "10", "??", ""],
 	Premiere3: ["4", "10", "10", "10", "", ""],
+	Prex2: ["4", "10", "10", "10"],
 },
 
 
@@ -16758,7 +17042,14 @@ data = {
 # 407	Summer of Love	Roo'Ra
 # 408	Kiss	Country Kko Kko
 # 409	Man & Woman	Cool
-# 410	First Love	Clon
+"04__First_Love_Clon":
+{
+	title: "First Love", artist: "Clon", channel: KPOP, bpm: "142.9", fromMix: "OBG_SE",
+	arcadeID: "410",
+	pumpoutID: "",
+
+	Prex2: ["4", "8", "7", "7"],
+},
 
 
 "04__A_Trap":
@@ -16803,6 +17094,7 @@ data = {
 	FiestaEX: "S4 S5 S10 D6  @1.20 S13 D14  @1.51 S2 S7",  #?
 	Exceed: ["2", "5", "9", "3", ""],
 	Prex3: ["4", "3", "4", "4", "", ""],
+	Prex2: ["4", "3", "4", "4"],
 },
 
 
@@ -16864,6 +17156,7 @@ data = {
 	Exceed2: ["", "7", "9", "7", ""],
 	Exceed: ["", "6", "9", "6", ""],
 	Prex3: ["", "6", "6", "6", "", ""],
+	Prex2: ["", "6", "6", "6"],
 },
 
 
@@ -16890,6 +17183,7 @@ data = {
 	Exceed2: ["", "7", "12", "8", "18"],
 	Exceed: ["", "6", "11", "8", "16"],
 	Prex3: ["", "7", "7", "7", "", ""],
+	Prex2: ["", "7", "7", "7"],
 },
 
 
@@ -16984,6 +17278,7 @@ data = {
 	FiestaEX: "=  @1.51 S13",
 	Fiesta: "Sp1`nl Dp3`fs  D15",
 	Zero: ["1", "", "", "3", ""],
+	Prex2: ["2", "", "", "3"],
 },
 
 
@@ -17069,6 +17364,7 @@ data = {
 	Exceed2: ["1", "7", "10", "5", ""],
 	Exceed: ["1", "6", "9", "4", ""],
 	Prex3: ["1", "5", "5", "4", "", ""],
+	Prex2: ["1", "5", "", "4"],
 },
 
 
@@ -17081,6 +17377,7 @@ data = {
 	NX: ["*1", "*2", "*5", "*2", "*5.5"],
 	Zero: ["1", "4", "9", "4", "11"],
 	Exceed2: ["1", "4", "9", "4", "11"],
+	Prex2: ["2", "3", "", "4"],
 },
 
 
@@ -17094,6 +17391,7 @@ data = {
 	pumpoutID: "",
 
 	Exceed2: ["1", "5", "", "", ""],
+	Prex2: ["3", "5", "", ""],
 },
 
 
@@ -17119,6 +17417,7 @@ data = {
 	Exceed: ["", "5", "9", "4", ""],
 	Prex3: ["", "5", "7", "5", "", ""],
 	Premiere3: ["", "5", "", "5", "", ""],
+	Prex2: ["", "5", "", "5"],
 },
 
 
@@ -17130,6 +17429,7 @@ data = {
 	pumpoutID: "",
 
 	Premiere3: ["", "4", "", "", "", ""],
+	Prex2: ["", "4", "", ""],
 },
 # 321	OK? OK! / Beauty and the Beast	DJ DOC
 # 322	Remix: 3-1	Fin.K.L/S#arp/Hans Band
@@ -17170,6 +17470,7 @@ data = {
 	Exceed2: ["", "5", "10", "5", ""],
 	Exceed: ["", "5", "8", "4", ""],
 	Prex3: ["", "5", "7", "5", "", ""],
+	Prex2: ["", "5", "", "5"],
 },
 
 
@@ -17223,11 +17524,19 @@ data = {
 	Exceed: ["", "6", "10", "6", "17"],
 	Prex3: ["", "8", "5", "7", "??", ""],
 	Premiere3: ["", "8", "5", "7", "", ""],
+	Prex2: ["", "8", "5", "7"],
 },
 
 
 # 206	Rewind	Lee Kang Shin
-# 207	I-yah!	H.O.T
+"02__I_Yah":
+{
+	title: "I-yah!", artist: "H.O.T.", channel: KPOP, bpm: "86", fromMix: "2nd",
+	arcadeID: "207",
+	pumpoutID: "",
+
+	Prex2: ["", "4", "", "4"],
+},
 
 
 "02__Fighting_Spirits":
@@ -17240,6 +17549,7 @@ data = {
 	Zero: ["2", "", "", "5", ""],
 	Exceed2: ["2", "", "", "5", ""],
 	Exceed: ["3", "", "", "5", ""],
+	Prex2: ["3", "", "", "5"],
 },
 
 
@@ -17266,6 +17576,7 @@ data = {
 	Exceed2: ["", "6", "8", "", ""],
 	Exceed: ["", "6", "12", "", ""],
 	Prex3: ["", "6", "3", "", "", ""],
+	Prex2: ["", "6", "", ""],
 },
 
 
@@ -17283,10 +17594,18 @@ data = {
 	NX: ["", "*3", "*6", "*3", "*7"],
 	Zero: ["", "5", "12", "6", "14"],
 	Exceed2: ["", "5", "", "6", ""],
+	Prex2: ["", "6", "", "7"],
 },
 
 
-# 214	Fever	Cho PD
+"02__Fever":
+{
+	title: "Fever", artist: "Cho PD", channel: KPOP, bpm: "110", fromMix: "2nd",
+	arcadeID: "214",
+	pumpoutID: "",
+
+	Prex2: ["3", "6", "", "6"],
+},
 # 215	Curiosity	Hans Band
 # 216	Love	Click-B
 # 217	Tell Me, Tell Me	S#arp
@@ -17359,6 +17678,7 @@ data = {
 	NX: ["*0.5", "", "", "", "*6.5"],
 	Zero: ["1", "", "", "", "11"],
 	Exceed2: ["1", "", "", "", ""],
+	Prex2: ["1", "", "", ""],
 	First: ["1", "", "", "", ""],
 },
 
@@ -17372,6 +17692,7 @@ data = {
 	Exceed2: ["1", "5", "", "5", ""],
 	Exceed: ["2", "5", "", "4", ""],
 	Prex3: ["2", "5", "", "5", "", ""],
+	Prex2: ["2", "5", "", "5"],
 },
 
 
@@ -17413,6 +17734,7 @@ data = {
 	Exceed: ["", "4", "", "4", ""],
 	Prex3: ["", "4", "", "4", "", ""],
 	Premiere3: ["", "4", "", "4", "", ""],
+	Prex2: ["", "4", "", "4"],
 },
 
 
@@ -17455,10 +17777,18 @@ data = {
 	Exceed: ["3", "5", "", "5", "18"],
 	Prex3: ["3", "5", "", "7", "??", ""],
 	Premiere3: ["3", "5", "", "7", "", ""],
+	Prex2: ["3", "5", "", "7"],
 },
 
 
-# 113	I Want U	Drunken Tiger
+"01__I_Want_U":
+{
+	title: "I Want U", artist: "Drunken Tiger", channel: KPOP, bpm: "87", fromMix: "1st",
+	arcadeID: "113",
+	pumpoutID: "",
+
+	Prex2: ["2", "", "", "2"],
+},
 # 114	I Don't Know Anything	Uhm Jung Hwa
 # 115	No Particular Reason	Park Mikyung
 # 116	Remix: 1-1	Fin.K.L/Cleo/Park Mee Kyung
