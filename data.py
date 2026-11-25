@@ -15300,8 +15300,26 @@ data = {
 },
 
 
-# A26	Oh! Rosa (Spanish Version)	BanYa - Exceed: requires unlock code
-# A27	First Love (Spanish Version)	BanYa - Exceed: requires unlock code
+"0A__Oh_Rosa_Spanish":
+{
+	title: "Oh! Rosa (Spanish Version)", artist: "BanYa", bpm: "148", fromMix: "Exceed",
+	arcadeID: "A26",
+	pumpoutID: "",
+
+	Exceed2: ["3", "6", "9", "7", ""],
+	Exceed: ["3", "5", "9", "6", ""],  # Requires the unlock code.
+},
+
+
+"0A__First_Love_Spanish":
+{
+	title: "First Love (Spanish Version)", artist: "BanYa", bpm: "104", fromMix: "Exceed",
+	arcadeID: "A27",
+	pumpoutID: "",
+
+	Exceed2: ["1", "4", "9", "4", ""],
+	Exceed: ["1", "4", "9", "3", ""],  # Requires the unlock code.
+},
 
 # AE01	A Little Less Conversation	Elvis vs. JXL - Exceed: SE home version only
 # AE03	Let's Groove	Earth, Wind, & Fire - Exceed: SE home version only
@@ -16873,8 +16891,8 @@ data = {
 	NX2: ["", "7", "11", "8", "16"],
 	NX: ["", "*3.5", "*5.5", "*4", "@1"],  NX_: ["", "", "", "", "@4"],
 	Zero: ["", "7", "9", "8", "16"],
-	Exceed2: ["", "7", "9", "8", "16"],
-	Exceed: ["", "7", "10", "9", "16"],
+	Exceed2: ["", "7", "9", "8", "18"],
+	Exceed: ["", "7", "10", "9", "18"],
 },
 
 
