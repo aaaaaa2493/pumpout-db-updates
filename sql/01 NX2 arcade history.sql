@@ -903,6 +903,41 @@ CROSS JOIN _nx2_version v
 JOIN operation o ON o.internalTitle = CASE v.key WHEN 'NX2' THEN 'INSERT' ELSE 'DELETE' END
 WHERE v.key = 'NX2' OR (v.key = 'NXA' AND t.code IN ('D12','E51','E53'));
 
+-- Clear inherited NX unlock text on existing charts whose unlock label ends in NX2.
+WITH expired AS (
+    SELECT DISTINCT cl.chartId, dst.versionId, old.internalDescription AS description
+    FROM _nx2_version dst
+    JOIN chartLabelVersion lv ON lv.versionId = dst.versionId
+    JOIN operation removed ON removed.operationId = lv.operationId AND removed.internalTitle = 'DELETE'
+    JOIN chartLabel cl USING (chartLabelId)
+    JOIN label l ON l.labelId = cl.labelId AND l.internalTitle = 'UNLOCK REQUIRED'
+    JOIN chart c USING (chartId)
+    JOIN chartVersion old ON old.chartId = cl.chartId AND old.versionId = (
+        SELECT p.versionId
+        FROM chartVersion cv JOIN _nx2_chain p USING (versionId)
+        WHERE cv.chartId = cl.chartId AND p.position < dst.position
+        ORDER BY p.position DESC LIMIT 1
+    )
+    JOIN _nx2_version src ON src.key = 'NX' AND src.versionId = old.versionId
+    JOIN operation active ON active.operationId = old.operationId AND active.internalTitle <> 'DELETE'
+    WHERE dst.key = 'NX2'
+      AND (
+          SELECT o.internalTitle
+          FROM songVersion sv JOIN _nx2_chain p USING (versionId) JOIN operation o USING (operationId)
+          WHERE sv.songId = c.songId AND p.position <= dst.position
+          ORDER BY p.position DESC LIMIT 1
+      ) <> 'DELETE'
+      AND NOT EXISTS (
+          SELECT 1 FROM chartVersion cv WHERE cv.chartId = cl.chartId AND cv.versionId = dst.versionId
+      )
+)
+INSERT INTO chartVersion (chartId, versionId, operationId, internalDescription)
+SELECT e.chartId, e.versionId, o.operationId,
+       CASE WHEN e.description = 'Unlock condition: pass Bern in Europe. While first half is new, ending is based off Division chart Wild version.'
+            THEN 'While first half is new, ending is based off Division chart Wild version.' END
+FROM expired e JOIN operation o ON o.internalTitle = 'EXISTS'
+WHERE e.description LIKE 'Unlock condition:%' OR e.description = 'To unlock, play 2-1 in Arcade 200 times.';
+
 DROP VIEW _nx2_existing_tags;
 DROP TABLE _nx2_existing;
 DROP TABLE _nx2_chart_ids;

@@ -712,6 +712,54 @@ FROM labels l CROSS JOIN _nxa_version v
 JOIN operation o ON o.internalTitle = CASE v.key WHEN 'NXA' THEN 'INSERT' ELSE 'DELETE' END
 WHERE v.key IN ('NXA', 'Fiesta');
 
+-- Keep continuing charts free of NX2/NXA unlock text once the label ends.
+WITH boundaries(previousKey, nextKey) AS (
+    VALUES
+        ('NX2', 'NXA'),
+        ('NXA', 'Fiesta')
+), expired AS (
+    SELECT DISTINCT cl.chartId, dst.versionId, g.gameIdentifier AS code, old.internalDescription AS description
+    FROM boundaries b
+    JOIN _nxa_version src ON src.key = b.previousKey
+    JOIN _nxa_version dst ON dst.key = b.nextKey
+    JOIN chartLabelVersion lv ON lv.versionId = dst.versionId
+    JOIN operation removed ON removed.operationId = lv.operationId AND removed.internalTitle = 'DELETE'
+    JOIN chartLabel cl USING (chartLabelId)
+    JOIN label l ON l.labelId = cl.labelId AND l.internalTitle = 'UNLOCK REQUIRED'
+    JOIN chart c USING (chartId)
+    JOIN songGameIdentifier g USING (songId)
+    JOIN chartVersion old ON old.chartId = cl.chartId AND old.versionId = src.versionId
+    JOIN operation active ON active.operationId = old.operationId AND active.internalTitle <> 'DELETE'
+    WHERE (
+        SELECT o.internalTitle
+        FROM songVersion sv JOIN _nxa_chain p USING (versionId) JOIN operation o USING (operationId)
+        WHERE sv.songId = c.songId AND p.position <= dst.position
+        ORDER BY p.position DESC LIMIT 1
+    ) <> 'DELETE'
+      AND NOT EXISTS (
+          SELECT 1 FROM chartVersion cv WHERE cv.chartId = cl.chartId AND cv.versionId = dst.versionId
+      )
+), notes AS (
+    SELECT chartId, versionId, CASE
+        WHEN code = 'F44' AND description LIKE 'Stepchart scroll at 1.15 rate so effective BPM is 138. Unlock condition:%'
+            THEN 'Stepchart scroll at 1.15 rate so effective BPM is 138.'
+        WHEN code = 'F53' AND description LIKE 'The chart scrolls at doubled BPM. Unlock condition:%'
+            THEN 'The chart scrolls at doubled BPM.'
+        WHEN code = 'F60' AND description = 'USB unlock. The chart scrolls at doubled BPM.'
+            THEN 'The chart scrolls at doubled BPM.'
+    END AS remainingDescription
+    FROM expired
+    WHERE description LIKE 'Unlock condition:%'
+       OR description IN ('Time unlock.', 'Time unlock in NX2.', 'Unlock required.', 'USB unlock.')
+       OR (code = 'F25' AND description = 'WorldMax 20% completion (doesn''t work if continued from NX2 file with higher %).')
+       OR (code = 'F44' AND description LIKE 'Stepchart scroll at 1.15 rate so effective BPM is 138. Unlock condition:%')
+       OR (code = 'F53' AND description LIKE 'The chart scrolls at doubled BPM. Unlock condition:%')
+       OR (code = 'F60' AND description = 'USB unlock. The chart scrolls at doubled BPM.')
+)
+INSERT INTO chartVersion (chartId, versionId, operationId, internalDescription)
+SELECT n.chartId, n.versionId, o.operationId, n.remainingDescription
+FROM notes n JOIN operation o ON o.internalTitle = 'EXISTS';
+
 DROP TABLE _nxa_chart_fix;
 DROP VIEW _nxa_chart_tags;
 DROP VIEW _nxa_chart_keys;
