@@ -44,6 +44,8 @@ Prex3 = 'Prex3'
 Premiere3 = 'Premiere3'
 # PREX 2: Normal, Hard, Crazy, Double.
 Prex2 = 'Prex2'
+# Premiere 2: Easy, Hard, Crazy, Full Double, unused Nightmare, Half Double.
+Premiere2 = 'Premiere2'
 Extra = 'Extra'
 First = '1st'
 
@@ -16049,6 +16051,7 @@ data = {
 	Prex3: ["3", "5", "7", "7", "??", "8"],
 	Premiere3: ["3", "5", "7", "7", "", "8"],
 	Prex2: ["3", "5", "7", "7"],
+	Premiere2: ["3", "5", "7", "7", "", "8"],
 },
 
 
@@ -16069,6 +16072,7 @@ data = {
 	FiestaEX: "=  @1.20 Sp3 Dp3  @1.51 S2 S8",
 	Fiesta: "S5 S11 S16 D17",
 	Prex2: ["3", "5", "6", "6"],
+	Premiere2: ["3", "5", "6", "6", "", "2"],
 },
 
 
@@ -16089,6 +16093,7 @@ data = {
 	Prex3: ["2", "3", "7", "4", "", "3"],
 	Premiere3: ["2", "3", "7", "4", "", "3"],
 	Prex2: ["2", "3", "7", "4"],
+	Premiere2: ["2", "3", "7", "4", "", "3"],
 },
 
 
@@ -16117,6 +16122,7 @@ data = {
 	Prex3: ["3", "8", "5", "6", "", "6"],
 	Premiere3: ["3", "8", "5", "6", "", "6"],
 	Prex2: ["3", "8", "5", "6"],
+	Premiere2: ["3", "8", "5", "6", "", "6"],
 },
 
 
@@ -16139,6 +16145,7 @@ data = {
 	Prex3: ["3", "6", "6", "6", "", "6"],
 	Premiere3: ["3", "6", "6", "6", "", "6"],
 	Prex2: ["3", "6", "6", "6"],
+	Premiere2: ["3", "6", "6", "6", "", "6"],
 },
 
 
@@ -16155,6 +16162,7 @@ data = {
 	Fiesta2: "=",
 	FiestaEX: "S5 S7 S13 D8  @1.20 S19",
 	Prex2: ["2", "4", "4", "6"],
+	Premiere2: ["2", "4", "4", "6", "", "5"],
 },
 
 
@@ -16176,6 +16184,7 @@ data = {
 	Exceed2: ["2", "5", "12", "6", "15"],
 	Premiere3: ["2", "4", "8", "4", "", "2"],
 	Prex2: ["2", "4", "8", "4"],
+	Premiere2: ["2", "4", "8", "4", "", "2"],
 },
 
 
@@ -16199,6 +16208,7 @@ data = {
 	Zero: ["1", "4", "8", "5", ""],
 	Exceed2: ["1", "4", "8", "5", ""],
 	Prex2: ["1", "3", "4", "5"],
+	Premiere2: ["1", "3", "4", "5", "", "4"],
 },
 
 
@@ -16219,6 +16229,7 @@ data = {
 	Zero: ["4", "7", "8", "6", "13"],
 	Exceed2: ["4", "7", "8", "6", "14"],
 	Prex2: ["3", "5", "4", "2"],
+	Premiere2: ["3", "5", "4", "2", "", "4"],
 },
 
 
@@ -16235,6 +16246,7 @@ data = {
 	Fiesta2: "=",
 	FiestaEX: "S4 S6 S12 D7 D12",
 	Prex2: ["2", "5", "5", "5"],
+	Premiere2: ["2", "5", "5", "5", "", "7"],
 },
 
 
@@ -16263,6 +16275,7 @@ data = {
 	Prex3: ["5", "8", "10", "8", "??", "9"],
 	Premiere3: ["5", "8", "10", "8", "", "9"],
 	Prex2: ["5", "8", "10", "8"],
+	Premiere2: ["5", "8", "10", "8", "", "9"],
 },
 
 
@@ -16292,6 +16305,7 @@ data = {
 	Prex3: ["6", "9", "9", "10", "??", "10"],
 	Premiere3: ["6", "9", "9", "10", "", "10"],
 	Prex2: ["6", "9", "9", "10"],
+	Premiere2: ["6", "9", "9", "10", "", "10"],
 },
 
 
@@ -16310,6 +16324,7 @@ data = {
 	FiestaEX: "=  @1.10 Dp3",
 	Fiesta: "S2 S4 S9",
 	Prex2: ["1", "2", "4", "5"],
+	Premiere2: ["1", "2", "4", "5", "", "5"],
 },
 
 
@@ -16332,6 +16347,7 @@ data = {
 	Prex3: ["4", "7", "3", "7", "", "7"],
 	Premiere3: ["4", "7", "3", "7", "", "7"],
 	Prex2: ["4", "7", "3", "7"],
+	Premiere2: ["4", "7", "3", "7", "", "7"],
 },
 
 
@@ -16348,6 +16364,7 @@ data = {
 	Fiesta2: "=",
 	FiestaEX: "S3 S8 S13 D8  @1.30 S14",
 	Prex2: ["4", "5", "3", "4"],
+	Premiere2: ["4", "5", "3", "4", "", "4"],
 },
 
 
@@ -16367,6 +16384,7 @@ data = {
 	Fiesta: "Sp3`nl S5`hd Dp5`fs  S18.new D19.new",
 	NX2: ["3", "5", "12", "3", ""],
 	Prex2: ["3", "5", "3", "3"],
+	Premiere2: ["3", "5", "3", "3", "", "3"],
 },
 
 
@@ -16385,6 +16403,7 @@ data = {
 	FiestaEX: "= S9  @1.10 Dp4  @1.30 S13  @1.51 S2 S4 S6",
 	Fiesta: "Sp4 Dp7",
 	Prex2: ["2", "4", "7", "6"],
+	Premiere2: ["2", "4", "7", "6", "", "6"],
 },
 
 
@@ -16403,6 +16422,7 @@ data = {
 	FiestaEX: "= S12  @1.10 Dp4  @1.30 S14 D15  @1.51 S2 S4 S6",
 	Fiesta: "Sp4 Dp6",
 	Prex2: ["3", "4", "5", "5"],
+	Premiere2: ["3", "4", "5", "5", "", "5"],
 },
 
 
@@ -16417,6 +16437,7 @@ data = {
 	Prex3: ["3", "5", "4", "5", "", "4"],
 	Premiere3: ["3", "5", "4", "5", "", "4"],
 	Prex2: ["3", "5", "4", "5"],
+	Premiere2: ["3", "5", "4", "5", "", "4"],
 },
 
 
@@ -16428,6 +16449,7 @@ data = {
 
 	Premiere3: ["1", "4", "2", "3", "", "3"],
 	Prex2: ["1", "4", "2", "3"],
+	Premiere2: ["1", "4", "2", "3", "", "3"],
 },
 
 
@@ -16442,6 +16464,7 @@ data = {
 	Prex3: ["3", "4", "6", "3", "", "4"],
 	Premiere3: ["3", "4", "6", "3", "", "4"],
 	Prex2: ["3", "4", "6", "3"],
+	Premiere2: ["3", "4", "6", "3", "", "4"],
 },
 
 
@@ -16452,6 +16475,7 @@ data = {
 	pumpoutID: "",
 
 	Prex2: ["2", "6", "4", "5"],
+	Premiere2: ["2", "6", "4", "5", "", "4"],
 },
 
 
@@ -16462,6 +16486,7 @@ data = {
 	pumpoutID: "",
 
 	Prex2: ["3", "4", "5", "4"],
+	Premiere2: ["3", "4", "5", "4", "", "5"],
 },
 
 
@@ -16472,6 +16497,7 @@ data = {
 	pumpoutID: "",
 
 	Prex2: ["3", "3", "3", "4"],
+	Premiere2: ["3", "3", "3", "4", "", "4"],
 },
 
 
@@ -16482,6 +16508,7 @@ data = {
 	pumpoutID: "",
 
 	Prex2: ["4", "4", "6", "5"],
+	Premiere2: ["4", "4", "6", "5", "", "5"],
 },
 
 
@@ -16492,6 +16519,7 @@ data = {
 	pumpoutID: "",
 
 	Prex2: ["4", "5", "3", "5"],
+	Premiere2: ["4", "5", "3", "5", "", "4"],
 },
 
 
@@ -16502,6 +16530,7 @@ data = {
 	pumpoutID: "",
 
 	Prex2: ["2", "4", "9", "3"],
+	Premiere2: ["2", "4", "9", "3", "", "3"],
 },
 
 
@@ -16512,6 +16541,7 @@ data = {
 	pumpoutID: "",
 
 	Prex2: ["2", "5", "3", "5"],
+	Premiere2: ["2", "5", "3", "5", "", "5"],
 },
 
 
@@ -16522,6 +16552,7 @@ data = {
 	pumpoutID: "",
 
 	Prex2: ["1", "3", "7", "3"],
+	Premiere2: ["1", "3", "7", "3", "", "5"],
 },
 
 
@@ -16537,6 +16568,7 @@ data = {
 	Prex3: ["3", "5", "6", "4", "??", "5"],
 	Premiere3: ["3", "5", "6", "4", "", "5"],
 	Prex2: ["3", "5", "6", "4"],
+	Premiere2: ["3", "5", "6", "4", "", "5"],
 },
 
 
@@ -16547,6 +16579,7 @@ data = {
 	pumpoutID: "",
 
 	Prex2: ["2", "6", "7", "5"],
+	Premiere2: ["2", "6", "7", "5", "", "4"],
 },
 
 
@@ -16557,6 +16590,7 @@ data = {
 	pumpoutID: "",
 
 	Prex2: ["4", "4", "8", "4"],
+	Premiere2: ["4", "4", "8", "4", "", "3"],
 },
 "07__The_Waves":
 {
@@ -16566,6 +16600,7 @@ data = {
 
 	Premiere3: ["4", "5", "4", "4", "", "4"],
 	Prex2: ["4", "5", "4", "3"],
+	Premiere2: ["4", "5", "4", "3", "", "4"],
 },
 
 
@@ -16577,6 +16612,7 @@ data = {
 
 	Premiere3: ["4", "4", "5", "4", "", "4"],
 	Prex2: ["4", "4", "5", "4"],
+	Premiere2: ["4", "4", "5", "4", "", "4"],
 },
 
 
@@ -16603,6 +16639,7 @@ data = {
 	Prex3: ["6", "8", "10", "12", "??", "9"],
 	Premiere3: ["6", "8", "10", "12", "", "9"],
 	Prex2: ["6", "8", "10", "12"],
+	Premiere2: ["6", "8", "10", "12", "", "9"],
 },
 
 
@@ -16629,6 +16666,7 @@ data = {
 	Prex3: ["6", "8", "9", "8", "??", "7"],
 	Premiere3: ["6", "8", "9", "8", "", "7"],
 	Prex2: ["6", "8", "9", "8"],
+	Premiere2: ["6", "8", "9", "8", "", "7"],
 },
 
 
@@ -16673,6 +16711,7 @@ data = {
 	Exceed: ["2", "4", "9", "4", ""],
 	Prex3: ["2", "4", "6", "4", "", ""],
 	Prex2: ["2", "4", "6", "4"],
+	Premiere2: ["2", "4", "6", "4", "", ""],
 },
 
 
@@ -16693,6 +16732,7 @@ data = {
 	NX2: ["2", "5", "16", "5", ""],
 	NX: ["*1", "*2.5", "@1", "*2.5", ""],
 	Zero: ["2", "4", "14", "4", ""],
+	Premiere2: ["3", "4", "5", "4", "", ""],
 },
 
 
@@ -16716,6 +16756,7 @@ data = {
 	Exceed: ["3", "5", "8", "4", ""],
 	Prex3: ["2", "3", "4", "4", "", ""],
 	Premiere3: ["2", "3", "4", "4", "", ""],
+	Premiere2: ["2", "3", "4", "4", "", ""],
 },
 
 
@@ -16735,6 +16776,7 @@ data = {
 	Exceed2: ["2", "5", "7", "4", ""],
 	Exceed: ["2", "5", "8", "4", ""],
 	Prex3: ["2", "3", "3", "3", "", ""],
+	Premiere2: ["2", "3", "3", "3", "", ""],
 },
 
 
@@ -16763,6 +16805,7 @@ data = {
 	Prex3: ["5", "6", "8", "9", "??", ""],
 	Premiere3: ["5", "6", "8", "9", "", ""],
 	Prex2: ["5", "6", "8", "9"],
+	Premiere2: ["5", "6", "8", "9", "", ""],
 },
 
 
@@ -16788,6 +16831,7 @@ data = {
 	Exceed2: ["2", "5", "10", "6", "11"],
 	Exceed: ["2", "5", "10", "5", "11"],
 	Prex3: ["2", "4", "3", "4", "??", ""],
+	Premiere2: ["2", "4", "3", "4", "", ""],
 },
 
 
@@ -16801,6 +16845,7 @@ data = {
 	Exceed: ["2", "5", "10", "4", "10"],
 	Prex3: ["3", "5", "2", "5", "??", ""],
 	Premiere3: ["3", "5", "2", "5", "", ""],
+	Premiere2: ["3", "5", "2", "5", "", ""],
 },
 
 
@@ -16871,6 +16916,7 @@ data = {
 	pumpoutID: "",
 
 	Prex2: ["2", "4", "4", "1"],
+	Premiere2: ["2", "4", "4", "1", "", ""],
 },
 
 
@@ -16897,6 +16943,7 @@ data = {
 	Prex3: ["4", "6", "9", "6", "", ""],
 	Premiere3: ["4", "6", "9", "6", "", ""],
 	Prex2: ["4", "6", "9", "6"],
+	Premiere2: ["4", "6", "9", "6", "", ""],
 },
 
 
@@ -16908,6 +16955,7 @@ data = {
 
 	Exceed: ["4", "6", "11", "6", ""],
 	Prex3: ["5", "5", "7", "6", "", ""],
+	Premiere2: ["5", "5", "7", "6", "", ""],
 },
 
 
@@ -16935,6 +16983,7 @@ data = {
 	Exceed: ["3", "5", "9", "6", ""],
 	Prex3: ["4", "6", "7", "7", "", ""],
 	Premiere3: ["4", "6", "7", "7", "", ""],
+	Premiere2: ["4", "6", "7", "7", "", ""],
 },
 
 
@@ -16958,6 +17007,7 @@ data = {
 	Prex3: ["4", "3", "8", "4", "", ""],
 	Premiere3: ["4", "3", "8", "4", "", ""],
 	Prex2: ["4", "3", "8", "4"],
+	Premiere2: ["4", "3", "8", "4", "", ""],
 },
 
 
@@ -16979,6 +17029,7 @@ data = {
 	Prex3: ["4", "4", "6", "6", "", ""],
 	Premiere3: ["4", "4", "6", "6", "", ""],
 	Prex2: ["4", "4", "6", "6"],
+	Premiere2: ["4", "4", "6", "6", "", ""],
 },
 
 
@@ -17007,6 +17058,7 @@ data = {
 	Prex3: ["4", "7", "6", "8", "", ""],
 	Premiere3: ["4", "7", "6", "8", "", ""],
 	Prex2: ["4", "7", "6", "8"],
+	Premiere2: ["4", "7", "6", "8", "", ""],
 },
 
 
@@ -17035,13 +17087,37 @@ data = {
 	Prex3: ["4", "10", "10", "10", "??", ""],
 	Premiere3: ["4", "10", "10", "10", "", ""],
 	Prex2: ["4", "10", "10", "10"],
+	Premiere2: ["4", "10", "10", "10", "", ""],
 },
 
 
-# 406	Sad Salsa	Baek Ji Young
-# 407	Summer of Love	Roo'Ra
+"04__Sad_Salsa":
+{
+	title: "Sad Salsa", artist: "Baek Ji Young", channel: KPOP, bpm: "125", fromMix: "OBG_SE",
+	arcadeID: "406",
+	pumpoutID: "",
+
+	Premiere2: ["4", "7", "8", "6", "", ""],
+},
+
+
+"04__Summer_of_Love":
+{
+	title: "Summer of Love", artist: "Roo'Ra", channel: KPOP, bpm: "125", fromMix: "OBG_SE",
+	arcadeID: "407",
+	pumpoutID: "",
+
+	Premiere2: ["4", "5", "6", "7", "", ""],
+},
 # 408	Kiss	Country Kko Kko
-# 409	Man & Woman	Cool
+"04__Man_and_Woman":
+{
+	title: "Man & Woman", artist: "Cool", channel: KPOP, bpm: "172.1", fromMix: "OBG_SE",
+	arcadeID: "409",
+	pumpoutID: "",
+
+	Premiere2: ["4", "4", "4", "5", "", ""],
+},
 "04__First_Love_Clon":
 {
 	title: "First Love", artist: "Clon", channel: KPOP, bpm: "142.9", fromMix: "OBG_SE",
@@ -17049,6 +17125,7 @@ data = {
 	pumpoutID: "",
 
 	Prex2: ["4", "8", "7", "7"],
+	Premiere2: ["4", "8", "7", "7", "", ""],
 },
 
 
@@ -17059,10 +17136,18 @@ data = {
 	pumpoutID: "",
 
 	Exceed2: ["1", "4", "12", "4", "13"],
+	Premiere2: ["4", "5", "5", "5", "", ""],
 },
 
 
-# 412	Disco Bus	Kim Hyun Jung
+"04__Disco_Bus":
+{
+	title: "Disco Bus", artist: "Kim Hyun Jung", channel: KPOP, bpm: "120.1", fromMix: "OBG_SE",
+	arcadeID: "412",
+	pumpoutID: "",
+
+	Premiere2: ["4", "5", "4", "", "", ""],
+},
 
 
 "04__Run":
@@ -17080,6 +17165,7 @@ data = {
 	Exceed: ["2", "5", "10", "6", ""],
 	Prex3: ["4", "7", "8", "7", "", ""],
 	Premiere3: ["4", "7", "8", "7", "", ""],
+	Premiere2: ["4", "7", "8", "7", "", ""],
 },
 
 
@@ -17095,6 +17181,7 @@ data = {
 	Exceed: ["2", "5", "9", "3", ""],
 	Prex3: ["4", "3", "4", "4", "", ""],
 	Prex2: ["4", "3", "4", "4"],
+	Premiere2: ["4", "3", "4", "4", "", ""],
 },
 
 
@@ -17130,6 +17217,7 @@ data = {
 	Exceed: ["", "6", "10", "6", "17"],
 	Prex3: ["", "6", "6", "6", "", ""],
 	Premiere3: ["", "6", "6", "6", "", ""],
+	Premiere2: ["", "6", "6", "6", "", ""],
 },
 
 
@@ -17157,6 +17245,7 @@ data = {
 	Exceed: ["", "6", "9", "6", ""],
 	Prex3: ["", "6", "6", "6", "", ""],
 	Prex2: ["", "6", "6", "6"],
+	Premiere2: ["", "6", "6", "6", "", ""],
 },
 
 
@@ -17184,6 +17273,7 @@ data = {
 	Exceed: ["", "6", "11", "8", "16"],
 	Prex3: ["", "7", "7", "7", "", ""],
 	Prex2: ["", "7", "7", "7"],
+	Premiere2: ["", "7", "7", "7", "", ""],
 },
 
 
@@ -17202,6 +17292,7 @@ data = {
 		# S12-XX - https:#www.youtube.com/watch?v=EHtChc2BGM0
 	NX: ["*1.5", "", "*5", "", "*5.5"],
 	Zero: ["3", "", "10", "", "11"],
+	Premiere2: ["3", "", "", "", "", ""],
 },
 
 
@@ -17217,6 +17308,7 @@ data = {
 	Phoenix: "=",
 	XX: "S6 S13",
 		#??? S13.updated
+	Premiere2: ["", "6", "6", "", "", ""],
 		# S13-XX - https:#www.youtube.com/watch?v=3VqEZxOfSdo
 },
 
@@ -17240,6 +17332,7 @@ data = {
 	Exceed2: ["1", "4", "", "5", ""],
 	Exceed: ["1", "5", "", "4", ""],
 	Prex3: ["1", "4", "", "3", "", ""],
+	Premiere2: ["1", "4", "", "3", "", ""],
 },
 
 
@@ -17259,6 +17352,7 @@ data = {
 	Fiesta2: "=",
 	FiestaEX: "=",
 	Fiesta: "S4 Sp2 Dp3",
+	Premiere2: ["2", "3", "", "4", "", ""],
 },
 
 
@@ -17279,6 +17373,7 @@ data = {
 	Fiesta: "Sp1`nl Dp3`fs  D15",
 	Zero: ["1", "", "", "3", ""],
 	Prex2: ["2", "", "", "3"],
+	Premiere2: ["2", "", "", "3", "", ""],
 },
 
 
@@ -17298,6 +17393,7 @@ data = {
 	Fiesta2: "=",
 	FiestaEX: "=",
 	Fiesta: "Sp4 Dp5  @1.10 S12 D13",
+	Premiere2: ["", "4", "", "4", "", ""],
 },
 
 
@@ -17323,6 +17419,7 @@ data = {
 	Exceed2: ["", "7", "9", "8", "18"],
 	Exceed: ["", "7", "10", "9", "18"],
 	Prex3: ["", "8", "8", "8", "??", ""],
+	Premiere2: ["", "8", "8", "8", "", ""],
 },
 
 
@@ -17343,6 +17440,7 @@ data = {
 	Exceed2: ["", "4", "", "", ""],
 	Exceed: ["", "4", "", "", ""],
 	Prex3: ["", "4", "", "", "", ""],
+	Premiere2: ["", "4", "", "", "", ""],
 },
 
 
@@ -17365,6 +17463,7 @@ data = {
 	Exceed: ["1", "6", "9", "4", ""],
 	Prex3: ["1", "5", "5", "4", "", ""],
 	Prex2: ["1", "5", "", "4"],
+	Premiere2: ["1", "", "", "4", "", ""],
 },
 
 
@@ -17378,6 +17477,7 @@ data = {
 	Zero: ["1", "4", "9", "4", "11"],
 	Exceed2: ["1", "4", "9", "4", "11"],
 	Prex2: ["2", "3", "", "4"],
+	Premiere2: ["2", "3", "", "4", "", ""],
 },
 
 
@@ -17395,8 +17495,24 @@ data = {
 },
 
 
-# 316	Separation With Her	Kim Hyun Jung
-# 317	Puyo Puyo	U.P
+"03__Separation_With_Her":
+{
+	title: "Separation With Her", artist: "Kim Hyun Jung", channel: KPOP, bpm: "141", fromMix: "OBG",
+	arcadeID: "316",
+	pumpoutID: "",
+
+	Premiere2: ["", "5", "5", "6", "", ""],
+},
+
+
+"03__Puyo_Puyo":
+{
+	title: "Puyo Puyo", artist: "U.P.", channel: KPOP, bpm: "140", fromMix: "OBG",
+	arcadeID: "317",
+	pumpoutID: "",
+
+	Premiere2: ["3", "", "", "4", "", ""],
+},
 
 
 "03__We_Are":
@@ -17418,10 +17534,19 @@ data = {
 	Prex3: ["", "5", "7", "5", "", ""],
 	Premiere3: ["", "5", "", "5", "", ""],
 	Prex2: ["", "5", "", "5"],
+	Premiere2: ["", "5", "", "5", "", ""],
 },
 
 
-# 319	Time to Say Goodbye	So Chan Hwui
+"03__Time_to_Say_Goodbye":
+{
+	title: "Time to Say Goodbye", artist: "So Chan Hwui", channel: KPOP, bpm: "132", fromMix: "OBG",
+	arcadeName: "Chance to Adios",
+	arcadeID: "319",
+	pumpoutID: "",
+
+	Premiere2: ["3", "5", "5", "", "", ""],
+},
 "03__Tell_Me":
 {
 	title: "Tell Me", artist: "Jinusean", channel: KPOP, bpm: "120", fromMix: "OBG",
@@ -17430,8 +17555,16 @@ data = {
 
 	Premiere3: ["", "4", "", "", "", ""],
 	Prex2: ["", "4", "", ""],
+	Premiere2: ["", "4", "", "", "", ""],
 },
-# 321	OK? OK! / Beauty and the Beast	DJ DOC
+"03__OK_OK":
+{
+	title: "OK? OK!", artist: "DJ DOC", channel: KPOP, bpm: "130", fromMix: "OBG",
+	arcadeID: "321",
+	pumpoutID: "",
+
+	Premiere2: ["3", "", "", "5", "", ""],
+},
 # 322	Remix: 3-1	Fin.K.L/S#arp/Hans Band
 # 323	Remix: 3-2	Park Mikyung
 # 324	Remix: 3-3 (BanYa Hip-Hop Remix)	BanYa
@@ -17445,7 +17578,14 @@ data = {
 
 
 
-# 201	Creamy Skinny	BanYa
+"02__Creamy_Skinny":
+{
+	title: "Creamy Skinny", artist: "BanYa", channel: ORIGINAL, bpm: "85.9", fromMix: "2nd",
+	arcadeID: "201",
+	pumpoutID: "",
+
+	Premiere2: ["2", "", "", "4", "", ""],
+},
 
 
 "02__Hate":
@@ -17458,6 +17598,7 @@ data = {
 	Exceed2: ["1", "4", "", "3", ""],
 	Exceed: ["1", "4", "", "3", ""],
 	Prex3: ["1", "4", "", "4", "", ""],
+	Premiere2: ["1", "4", "", "4", "", ""],
 },
 
 
@@ -17471,6 +17612,7 @@ data = {
 	Exceed: ["", "5", "8", "4", ""],
 	Prex3: ["", "5", "7", "5", "", ""],
 	Prex2: ["", "5", "", "5"],
+	Premiere2: ["", "5", "", "5", "", ""],
 },
 
 
@@ -17497,6 +17639,7 @@ data = {
 	Exceed2: ["2", "7", "14", "3", "17"],
 	Exceed: ["2", "5", "13", "3", "18"],
 	Prex3: ["3", "6", "10", "5", "??", ""],
+	Premiere2: ["3", "6", "", "5", "", ""],
 },
 
 
@@ -17525,10 +17668,18 @@ data = {
 	Prex3: ["", "8", "5", "7", "??", ""],
 	Premiere3: ["", "8", "5", "7", "", ""],
 	Prex2: ["", "8", "5", "7"],
+	Premiere2: ["", "8", "5", "7", "", ""],
 },
 
 
-# 206	Rewind	Lee Kang Shin
+"02__Rewind":
+{
+	title: "Rewind", artist: "Lee Kang Shin", channel: KPOP, bpm: "125.6", fromMix: "2nd",
+	arcadeID: "206",
+	pumpoutID: "",
+
+	Premiere2: ["3", "", "", "", "", ""],
+},
 "02__I_Yah":
 {
 	title: "I-yah!", artist: "H.O.T.", channel: KPOP, bpm: "86", fromMix: "2nd",
@@ -17577,6 +17728,7 @@ data = {
 	Exceed: ["", "6", "12", "", ""],
 	Prex3: ["", "6", "3", "", "", ""],
 	Prex2: ["", "6", "", ""],
+	Premiere2: ["", "6", "", "", "", ""],
 },
 
 
@@ -17595,6 +17747,7 @@ data = {
 	Zero: ["", "5", "12", "6", "14"],
 	Exceed2: ["", "5", "", "6", ""],
 	Prex2: ["", "6", "", "7"],
+	Premiere2: ["", "6", "", "7", "", ""],
 },
 
 
@@ -17605,9 +17758,26 @@ data = {
 	pumpoutID: "",
 
 	Prex2: ["3", "6", "", "6"],
+	Premiere2: ["3", "6", "", "6", "", ""],
 },
-# 215	Curiosity	Hans Band
-# 216	Love	Click-B
+"02__Curiosity":
+{
+	title: "Curiosity", artist: "Hans Band", channel: KPOP, bpm: "137", fromMix: "2nd",
+	arcadeID: "215",
+	pumpoutID: "",
+
+	Premiere2: ["2", "2", "", "3", "", ""],
+},
+
+
+"02__Love_Click_B":
+{
+	title: "Love", artist: "Click-B", channel: KPOP, bpm: "140", fromMix: "2nd",
+	arcadeID: "216",
+	pumpoutID: "",
+
+	Premiere2: ["", "5", "", "", "", ""],
+},
 # 217	Tell Me, Tell Me	S#arp
 # 218	Heart Break	Jo Sung Mo
 # 219	Remix: 2-1	Jo Sung Mo
@@ -17693,12 +17863,38 @@ data = {
 	Exceed: ["2", "5", "", "4", ""],
 	Prex3: ["2", "5", "", "5", "", ""],
 	Prex2: ["2", "5", "", "5"],
+	Premiere2: ["2", "5", "", "5", "", ""],
 },
 
 
-# 105	Black Cat	Turbo
-# 106	Pom Pom Pom	Sechskies
-# 107	The Rap	Honey Family
+"01__Black_Cat":
+{
+	title: "Black Cat", artist: "Turbo", channel: KPOP, bpm: "150", fromMix: "1st",
+	arcadeID: "105",
+	pumpoutID: "",
+
+	Premiere2: ["", "5", "", "5", "", ""],
+},
+
+
+"01__Pom_Pom_Pom":
+{
+	title: "Pom Pom Pom", artist: "Sechskies", channel: KPOP, bpm: "150", fromMix: "1st",
+	arcadeID: "106",
+	pumpoutID: "",
+
+	Premiere2: ["1", "6", "", "5", "", ""],
+},
+
+
+"01__The_Rap_act_2":
+{
+	title: "The Rap: Act 2", artist: "Honey Family", channel: KPOP, bpm: "90", fromMix: "1st",
+	arcadeID: "107",
+	pumpoutID: "",
+
+	Premiere2: ["2", "", "", "", "", ""],
+},
 
 
 "01__Come_to_Me":
@@ -17712,6 +17908,7 @@ data = {
 	Exceed: ["2", "5", "8", "4", ""],
 	Prex3: ["3", "6", "4", "6", "", ""],
 	Premiere3: ["3", "6", "", "6", "", ""],
+	Premiere2: ["3", "6", "", "6", "", ""],
 },
 
 
@@ -17735,10 +17932,18 @@ data = {
 	Prex3: ["", "4", "", "4", "", ""],
 	Premiere3: ["", "4", "", "4", "", ""],
 	Prex2: ["", "4", "", "4"],
+	Premiere2: ["", "4", "", "4", "", ""],
 },
 
 
-# 110	What Do U Really Want	Monocrome
+"01__What_Do_U_Really_Want":
+{
+	title: "What Do U Really Want?", artist: "Monocrome", channel: KPOP, bpm: "112.12", fromMix: "1st",
+	arcadeID: "110",
+	pumpoutID: "",
+
+	Premiere2: ["4", "", "", "", "", ""],
+},
 
 
 "01__Hatred":
@@ -17752,6 +17957,7 @@ data = {
 	Fiesta: "S6 S13`cz D7 D16`nm Dp7",  #??? hd fs
 	Zero: ["2", "7", "13", "7", "16"],
 	Exceed2: ["2", "7", "13", "7", "16"],
+	Premiere2: ["", "7", "", "7", "", ""],
 },
 
 
@@ -17778,6 +17984,7 @@ data = {
 	Prex3: ["3", "5", "", "7", "??", ""],
 	Premiere3: ["3", "5", "", "7", "", ""],
 	Prex2: ["3", "5", "", "7"],
+	Premiere2: ["3", "5", "", "7", "", ""],
 },
 
 
@@ -17788,9 +17995,26 @@ data = {
 	pumpoutID: "",
 
 	Prex2: ["2", "", "", "2"],
+	Premiere2: ["2", "", "", "2", "", ""],
 },
-# 114	I Don't Know Anything	Uhm Jung Hwa
-# 115	No Particular Reason	Park Mikyung
+"01__I_Dont_Know_Anything":
+{
+	title: "I Don't Know Anything", artist: "Uhm Jung Hwa", channel: KPOP, bpm: "129.85", fromMix: "1st",
+	arcadeID: "114",
+	pumpoutID: "",
+
+	Premiere2: ["3", "", "", "3", "", ""],
+},
+
+
+"01__No_Particular_Reason":
+{
+	title: "No Particular Reason", artist: "Park Mee Kyung", channel: KPOP, bpm: "133", fromMix: "1st",
+	arcadeID: "115",
+	pumpoutID: "",
+
+	Premiere2: ["3", "", "", "4", "", ""],
+},
 # 116	Remix: 1-1	Fin.K.L/Cleo/Park Mee Kyung
 # 117	Remix: 1-2	Park Mikyung/Jo Sung Mo/Uhm Jung Hwa
 # 118	Remix: 1-3	Kim Gun Mo/Clon/Sechskies
