@@ -6,6 +6,9 @@
 -- Arcade menus and Bonus Stage charts: https://youtu.be/oBVuYnBvXPU, https://youtu.be/BsAicst-pw8, https://youtu.be/sj9E5-6XJV4
 -- Cabinet ratings: https://youtu.be/AG69mhfHK64?t=4860, https://youtu.be/AG69mhfHK64?t=6130
 -- Final Audition Episode 1 ordinary Double lineage: https://youtu.be/i6znlPD9VI8?t=18
+-- Sechskies Remix: SE and Collection release tables (Yuuto), early levels (LNAXO/H1).
+-- Perfect Collection Double and Remix Crazy: https://youtu.be/JIASZUg6Sao?t=14, https://youtu.be/g1b-8GJjtCY?t=20
+-- Extra S6/D6 menu: https://youtu.be/NgDdcsf-HoI?t=5, https://youtu.be/w6OgNXuV1P8?t=0
 -- Apply once after 12: sqlite3 -bail DATABASE < FILE
 
 BEGIN IMMEDIATE;
@@ -15,6 +18,7 @@ WITH releases(key, mixTitle) AS (
     VALUES
         ('OBG',      '3rd O.B.G'),
         ('SE',       'The O.B.G / Season Evolution'),
+        ('Collection', 'The Collection'),
         ('Perfect',  'The Perfect Collection'),
         ('Extra',    'Extra'),
         ('Premiere', 'The Premiere'),
@@ -323,6 +327,11 @@ WITH levels(code, slot, difficultyTitle, debut) AS (
         ('325', 'RS', '06', 'OBG'),
         ('325', 'RD', '06', 'OBG'),
         ('405', 'XD', '03', 'Extra'),
+        -- Early continuity with Extra is unverified. Yuuto gives SE 6 and Collection/Perfect 5;
+        -- for PC's separate Crazy use LNAXO's 6. Those early numbers are working values.
+        ('415', 'EarlyRS', '06', 'SE'),
+        ('415', 'EarlyRD', '06', 'SE'),
+        ('415', 'EarlyRC', '06', 'Perfect'),
         ('415', 'RS', '06', 'Extra'),
         ('415', 'RD', '06', 'Extra'),
         ('505', 'XD', '01', 'Extra'),
@@ -342,8 +351,8 @@ WITH levels(code, slot, difficultyTitle, debut) AS (
         ('927', 'RD', '06', 'Extra')
 )
 SELECT l.*, g.songId, v.versionId AS debutVersionId,
-       CASE WHEN l.slot IN ('XD', 'RD') THEN 'Double' ELSE 'Single' END AS modeTitle,
-       (SELECT max(chartId) FROM chart) + row_number() OVER (ORDER BY l.code, l.slot) AS chartId
+       CASE WHEN l.slot IN ('XD', 'RD', 'EarlyRD') THEN 'Double' ELSE 'Single' END AS modeTitle,
+       (SELECT max(chartId) FROM chart) + row_number() OVER (ORDER BY l.slot LIKE 'Early%', l.code, l.slot) AS chartId
 FROM levels l JOIN songGameIdentifier g ON g.gameIdentifier = l.code
 JOIN _extra_version v ON v.key = l.debut;
 
@@ -361,8 +370,22 @@ SELECT c.chartId, c.debutVersionId, o.operationId,
 FROM _extra_chart_ids c JOIN operation o ON o.internalTitle = 'INSERT'
 UNION ALL
 SELECT c.chartId, v.versionId, o.operationId, NULL
-FROM _extra_chart_ids c JOIN _extra_version v ON v.key = 'Premiere'
+FROM _extra_chart_ids c
+JOIN _extra_version v ON v.key = CASE WHEN c.slot LIKE 'Early%' THEN 'Extra' ELSE 'Premiere' END
 JOIN operation o ON o.internalTitle = 'DELETE';
+
+-- Remix Crazy is a separate Single chart in Perfect Collection, not in Extra.
+INSERT INTO chartLabel (chartLabelId, chartId, labelId)
+SELECT (SELECT max(chartLabelId) FROM chartLabel) + 1, c.chartId, l.labelId
+FROM _extra_chart_ids c JOIN label l ON l.internalTitle = 'CRAZY'
+WHERE c.slot = 'EarlyRC';
+
+INSERT INTO chartLabelVersion (chartLabelId, versionId, operationId, internalDescription)
+SELECT cl.chartLabelId, v.versionId, o.operationId, NULL
+FROM _extra_chart_ids c JOIN chartLabel cl USING (chartId)
+JOIN _extra_version v ON v.key IN ('Perfect', 'Extra')
+JOIN operation o ON o.internalTitle = CASE v.key WHEN 'Perfect' THEN 'INSERT' ELSE 'DELETE' END
+WHERE c.slot = 'EarlyRC';
 
 CREATE TEMP VIEW _extra_rating_fix AS
 WITH ordinary(code, labelTitle, modeTitle, oldLevel, newLevel) AS (
@@ -394,6 +417,10 @@ SELECT chartId, 'Double', '10' FROM _extra_episode_one;
 
 CREATE TEMP VIEW _extra_ratings AS
 SELECT chartId, modeTitle, difficultyTitle, debutVersionId AS versionId FROM _extra_chart_ids
+UNION ALL
+SELECT c.chartId, c.modeTitle, '05', v.versionId
+FROM _extra_chart_ids c JOIN _extra_version v ON v.key = 'Collection'
+WHERE c.slot IN ('EarlyRS', 'EarlyRD')
 UNION ALL
 SELECT f.chartId, f.modeTitle, f.difficultyTitle, v.versionId
 FROM _extra_rating_fix f JOIN _extra_version v ON v.key = 'Extra'
