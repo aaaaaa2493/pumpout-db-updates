@@ -65,6 +65,7 @@ SeasonEvolution = 'SeasonEvolution'
 OBG = 'OBG'
 # 2nd Dance Floor: Easy, Hard, unused Crazy, Double; optional Remix S/D/C.
 Second = '2nd'
+# The 1st Dance Floor: Easy, Hard, unused Crazy, Double, unused; remixes use the S/D/C positions.
 First = '1st'
 
 KPOP = 'KPOP'
@@ -14836,6 +14837,7 @@ data = {
 	Perfect: ["", "", "", "", "7", "7", ""],
 	Collection: ["", "", "", "", "7", "7", ""],
 	Second: ["", "", "", "", "7", "7", ""],
+	First: ["", "", "", "", "7", "", ""],
 },
 
 
@@ -18617,6 +18619,7 @@ data = {
 	Perfect: ["", "7", "", "7"],
 	Collection: ["", "7", "", "7"],
 	Second: ["", "7", "", "7"],
+	First: ["", "7", "", "7", ""],
 },
 
 
@@ -18634,6 +18637,7 @@ data = {
 	Perfect: ["", "7", "", "7"],
 	Collection: ["", "7", "", "7"],
 	Second: ["", "7", "", "7"],
+	First: ["", "7", "", "7", ""],
 },
 
 
@@ -18674,6 +18678,7 @@ data = {
 	Extra: ["2", "5", "", "5", ""],
 	Perfect: ["2", "5", "", "5"],
 	Collection: ["2", "5", "", "5"],
+	First: ["2", "5", "", "5", ""],
 },
 
 
@@ -18688,6 +18693,7 @@ data = {
 	Premiere: ["", "5", "", "5"],
 	Perfect: ["", "5", "", "5"],
 	Collection: ["", "5", "", "5"],
+	First: ["", "5", "", "5", ""],
 },
 
 
@@ -18702,6 +18708,7 @@ data = {
 	Premiere: ["1", "6", "", "5"],
 	Perfect: ["1", "6", "", "5"],
 	Collection: ["1", "6", "", "5"],
+	First: ["1", "6", "", "5", ""],
 },
 
 
@@ -18717,6 +18724,7 @@ data = {
 	Perfect: ["2", "", "", ""],
 	Collection: ["2", "", "", ""],
 	Second: ["2", "", "", ""],
+	First: ["2", "", "", "", ""],
 },
 
 
@@ -18736,6 +18744,7 @@ data = {
 	Premiere: ["3", "6", "", "6"],
 	Perfect: ["3", "6", "", "6"],
 	Collection: ["3", "6", "", "6"],
+	First: ["3", "6", "", "6", ""],
 },
 
 
@@ -18766,6 +18775,7 @@ data = {
 	Perfect: ["", "4", "", "4"],
 	Collection: ["", "4", "", "4"],
 	Second: ["", "4", "", "4"],
+	First: ["4", "4", "", "4", ""],
 },
 
 
@@ -18780,6 +18790,7 @@ data = {
 	Premiere: ["4", "", "", ""],
 	Perfect: ["4", "", "", ""],
 	Collection: ["4", "", "", ""],
+	First: ["4", "4", "", "", ""],
 },
 
 
@@ -18799,6 +18810,7 @@ data = {
 	Premiere: ["", "7", "", "7"],
 	Perfect: ["", "7", "", "7"],
 	Collection: ["", "7", "", "7"],
+	First: ["", "7", "", "7", ""],
 },
 
 
@@ -18834,6 +18846,7 @@ data = {
 	SeasonEvolution: ["3", "5", "", "5"],
 	OBG: ["3", "5", "", "5"],
 	Second: ["3", "5", "", "5"],
+	First: ["3", "5", "", "", ""],
 },
 
 
@@ -18850,6 +18863,7 @@ data = {
 	Extra: ["2", "", "", "2", ""],
 	Perfect: ["2", "", "", "2"],
 	Collection: ["2", "", "", "2"],
+	First: ["2", "", "", "2", ""],
 },
 "01__I_Dont_Know_Anything":
 {
@@ -18862,6 +18876,7 @@ data = {
 	Premiere: ["3", "", "", "3"],
 	Perfect: ["3", "", "", "3"],
 	Collection: ["3", "", "", "3"],
+	First: ["3", "3", "", "3", ""],
 },
 
 
@@ -18876,6 +18891,7 @@ data = {
 	Premiere: ["3", "", "", "4"],
 	Perfect: ["3", "", "", "4"],
 	Collection: ["3", "", "", "4"],
+	First: ["3", "3", "", "4", ""],
 },
 "01__Diva_Remix":
 {
@@ -18885,6 +18901,7 @@ data = {
 
 	Perfect: ["", "", "", "", "4", "", ""],
 	Collection: ["", "", "", "", "4", "", ""],
+	First: ["", "", "", "", "4", "", ""],
 },
 
 
@@ -18896,6 +18913,7 @@ data = {
 
 	Perfect: ["", "", "", "", "4", "", ""],
 	Collection: ["", "", "", "", "4", "", ""],
+	First: ["", "", "", "", "5", "", ""],
 },
 
 
@@ -18907,6 +18925,7 @@ data = {
 
 	Perfect: ["", "", "", "", "6", "", ""],
 	Collection: ["", "", "", "", "6", "", ""],
+	First: ["", "", "", "", "7", "", ""],
 },
 # 119	Remix: 1-4 (Turbo Remix)	Turbo
 # 120	Remix: Battle 1 - HipHop	BanYa
