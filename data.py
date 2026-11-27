@@ -59,6 +59,8 @@ Extra = 'Extra'
 Perfect = 'Perfect'
 # The Collection uses the same N/H/C/D and optional Remix S/D/C positions.
 Collection = 'Collection'
+# Season Evolution uses the Collection slot order.
+SeasonEvolution = 'SeasonEvolution'
 First = '1st'
 
 KPOP = 'KPOP'
@@ -14310,6 +14312,7 @@ data = {
 	Zero_: ["", "??", "??", "??", ""],
 	Perfect: ["", "", "", "", "6", "6", "6"],
 	Collection: ["", "", "", "", "6", "6", ""],
+	SeasonEvolution: ["", "", "", "", "7", "6", ""],
 },
 
 
@@ -14809,6 +14812,7 @@ data = {
 	Zero_: ["", "7", "11", "9", ""],
 	Perfect: ["", "", "", "", "6", "6", ""],
 	Collection: ["", "", "", "", "6", "6", ""],
+	SeasonEvolution: ["", "", "", "", "6", "6", ""],
 },
 
 
@@ -14839,6 +14843,7 @@ data = {
 	Exceed2_: ["", "9", "10", "12", "??"],
 	Perfect: ["", "", "", "", "6", "6", "6"],
 	Collection: ["", "", "", "", "6", "6", "6"],
+	SeasonEvolution: ["", "", "", "", "7", "6", "6"],
 },
 
 
@@ -14879,6 +14884,7 @@ data = {
 	Exceed2_: ["", "6", "7", "6", ""],
 	Perfect: ["", "", "", "", "5", "5", ""],
 	Collection: ["", "", "", "", "5", "5", ""],
+	SeasonEvolution: ["", "", "", "", "5", "5", ""],
 },
 
 
@@ -17345,6 +17351,7 @@ data = {
 	Premiere: ["4", "6", "7", "7"],
 	Perfect: ["4", "6", "7", "7"],
 	Collection: ["4", "6", "7", "7"],
+	SeasonEvolution: ["4", "6", "7", "7"],
 },
 
 
@@ -17374,6 +17381,7 @@ data = {
 	Extra: ["2", "4", "", "4", ""],
 	Perfect: ["4", "3", "8", "4"],
 	Collection: ["4", "3", "8", "4"],
+	SeasonEvolution: ["4", "3", "8", "4"],
 },
 
 
@@ -17401,6 +17409,7 @@ data = {
 	Extra: ["4", "4", "", "6", ""],
 	Perfect: ["4", "4", "6", "6"],
 	Collection: ["4", "4", "6", "6"],
+	SeasonEvolution: ["4", "4", "6", "6"],
 },
 
 
@@ -17435,6 +17444,7 @@ data = {
 	Extra: ["4", "7", "", "8", ""],
 	Perfect: ["4", "7", "6", "8"],
 	Collection: ["4", "7", "6", "8"],
+	SeasonEvolution: ["4", "7", "6", "8"],
 },
 
 
@@ -17469,6 +17479,7 @@ data = {
 	Extra: ["7", "10", "", "10", "", "3", "3"],
 	Perfect: ["4", "10", "10", "10"],
 	Collection: ["4", "10", "10", "10"],
+	SeasonEvolution: ["4", "10", "10", "10"],
 },
 
 
@@ -17483,6 +17494,7 @@ data = {
 	Premiere: ["4", "7", "8", "6"],
 	Perfect: ["4", "7", "8", "6"],
 	Collection: ["4", "7", "8", "6"],
+	SeasonEvolution: ["3", "7", "8", "6"],
 },
 
 
@@ -17497,8 +17509,20 @@ data = {
 	Premiere: ["4", "5", "6", "7"],
 	Perfect: ["4", "5", "6", "7"],
 	Collection: ["4", "5", "6", "7"],
+	SeasonEvolution: ["3", "5", "6", "7"],
 },
-# 408	Kiss	Country Kko Kko
+
+
+"04__Kiss":
+{
+	title: "Kiss", artist: "Country Kko Kko", channel: KPOP, bpm: "142.67", fromMix: "OBG_SE",
+	arcadeID: "408",
+	pumpoutID: "",
+
+	SeasonEvolution: ["4", "5", "5", "7"],
+},
+
+
 "04__Man_and_Woman":
 {
 	title: "Man & Woman", artist: "Cool", channel: KPOP, bpm: "172.1", fromMix: "OBG_SE",
@@ -17510,6 +17534,7 @@ data = {
 	Premiere: ["4", "4", "4", "5"],
 	Perfect: ["4", "4", "4", "5"],
 	Collection: ["4", "4", "4", "5"],
+	SeasonEvolution: ["5", "4", "4", "5"],
 },
 "04__First_Love_Clon":
 {
@@ -17523,6 +17548,7 @@ data = {
 	Premiere: ["4", "8", "7", "7"],
 	Perfect: ["4", "8", "7", "7"],
 	Collection: ["4", "8", "7", "7"],
+	SeasonEvolution: ["4", "8", "7", "7"],
 },
 
 
@@ -17538,6 +17564,7 @@ data = {
 	Premiere: ["4", "5", "5", "5"],
 	Perfect: ["4", "5", "5", "5"],
 	Collection: ["4", "5", "5", "5"],
+	SeasonEvolution: ["4", "5", "5", "5"],
 },
 
 
@@ -17552,6 +17579,7 @@ data = {
 	Premiere: ["4", "5", "4", ""],
 	Perfect: ["4", "5", "4", ""],
 	Collection: ["4", "5", "4", ""],
+	SeasonEvolution: ["3", "5", "4", ""],
 },
 
 
@@ -17575,6 +17603,7 @@ data = {
 	Premiere: ["4", "7", "8", "7"],
 	Perfect: ["4", "7", "8", "7"],
 	Collection: ["4", "7", "8", "7"],
+	SeasonEvolution: ["6", "7", "8", "7"],
 },
 
 
@@ -17596,6 +17625,7 @@ data = {
 	Extra: ["3", "3", "", "4", ""],
 	Perfect: ["4", "3", "4", "4"],
 	Collection: ["4", "3", "4", "4"],
+	SeasonEvolution: ["3", "3", "4", "4"],
 },
 
 
@@ -17608,6 +17638,7 @@ data = {
 	Extra: ["", "", "", "", "", "6", "6"],
 	Perfect: ["", "", "", "", "5", "5", "6"],
 	Collection: ["", "", "", "", "5", "5", ""],
+	SeasonEvolution: ["", "", "", "", "7", "6", ""],
 },
 # 417	Space Fantasy	E-paksa - it is in list as 517
 
@@ -17645,6 +17676,7 @@ data = {
 	Premiere: ["", "6", "6", "6"],
 	Perfect: ["", "6", "6", "6"],
 	Collection: ["", "6", "6", "6"],
+	SeasonEvolution: ["", "6", "6", "6"],
 },
 
 
@@ -17678,6 +17710,7 @@ data = {
 	Extra: ["", "6", "", "6", ""],
 	Perfect: ["", "6", "6", "6"],
 	Collection: ["", "6", "6", "6"],
+	SeasonEvolution: ["", "6", "6", "7"],
 },
 
 
@@ -17711,6 +17744,7 @@ data = {
 	Extra: ["", "7", "", "7", "", "2", "2"],
 	Perfect: ["", "7", "7", "7"],
 	Collection: ["", "7", "7", "7"],
+	SeasonEvolution: ["", "7", "7", "7"],
 },
 
 
@@ -17734,6 +17768,7 @@ data = {
 	Premiere: ["3", "", "", ""],
 	Perfect: ["3", "", "", ""],
 	Collection: ["3", "", "", ""],
+	SeasonEvolution: ["3", "", "", ""],
 },
 
 
@@ -17754,6 +17789,7 @@ data = {
 	Premiere: ["", "6", "6", ""],
 	Perfect: ["", "6", "6", ""],
 	Collection: ["", "6", "6", ""],
+	SeasonEvolution: ["", "6", "6", ""],
 		# S13-XX - https:#www.youtube.com/watch?v=3VqEZxOfSdo
 },
 
@@ -17782,6 +17818,7 @@ data = {
 	Premiere: ["1", "4", "", "3"],
 	Perfect: ["1", "4", "", "3"],
 	Collection: ["1", "4", "", "3"],
+	SeasonEvolution: ["1", "4", "", "3"],
 },
 
 
@@ -17806,6 +17843,7 @@ data = {
 	Premiere: ["2", "3", "", "4"],
 	Perfect: ["2", "3", "", "4"],
 	Collection: ["2", "3", "", "4"],
+	SeasonEvolution: ["2", "3", "", "4"],
 },
 
 
@@ -17832,6 +17870,7 @@ data = {
 	Extra: ["2", "", "", "3", ""],
 	Perfect: ["2", "", "", "3"],
 	Collection: ["2", "", "", "3"],
+	SeasonEvolution: ["2", "", "", "3"],
 },
 
 
@@ -17856,6 +17895,7 @@ data = {
 	Premiere: ["", "4", "", "4"],
 	Perfect: ["", "4", "", "4"],
 	Collection: ["", "4", "", "4"],
+	SeasonEvolution: ["", "4", "", "4"],
 },
 
 
@@ -17886,6 +17926,7 @@ data = {
 	Premiere: ["", "8", "8", "8"],
 	Perfect: ["", "8", "8", "8"],
 	Collection: ["", "8", "8", "8"],
+	SeasonEvolution: ["", "8", "8", "8"],
 },
 
 
@@ -17911,6 +17952,7 @@ data = {
 	Premiere: ["", "4", "", ""],
 	Perfect: ["", "4", "", ""],
 	Collection: ["", "4", "", ""],
+	SeasonEvolution: ["", "4", "", ""],
 },
 
 
@@ -17939,6 +17981,7 @@ data = {
 	Extra: ["1", "5", "", "4", ""],
 	Perfect: ["1", "", "", "4"],
 	Collection: ["1", "", "", "4"],
+	SeasonEvolution: ["1", "", "", "4"],
 },
 
 
@@ -17958,6 +18001,7 @@ data = {
 	Extra: ["2", "3", "", "4", ""],
 	Perfect: ["2", "3", "", "4"],
 	Collection: ["2", "3", "", "4"],
+	SeasonEvolution: ["2", "3", "", "4"],
 },
 
 
@@ -17971,6 +18015,7 @@ data = {
 	Premiere: ["2", "", "", "5"],
 	Perfect: ["2", "", "", "5"],
 	Collection: ["2", "", "", "5"],
+	SeasonEvolution: ["2", "", "", "5"],
 },
 
 
@@ -17987,6 +18032,7 @@ data = {
 	Extra: ["3", "5", "", "", ""],
 	Perfect: ["3", "5", "", ""],
 	Collection: ["3", "5", "", ""],
+	SeasonEvolution: ["3", "5", "", ""],
 },
 
 
@@ -18001,6 +18047,7 @@ data = {
 	Premiere: ["", "5", "5", "6"],
 	Perfect: ["", "5", "5", "6"],
 	Collection: ["", "5", "5", "6"],
+	SeasonEvolution: ["", "5", "5", "6"],
 },
 
 
@@ -18015,6 +18062,7 @@ data = {
 	Premiere: ["3", "", "", "4"],
 	Perfect: ["3", "", "", "4"],
 	Collection: ["3", "", "", "4"],
+	SeasonEvolution: ["3", "", "", "4"],
 },
 
 
@@ -18043,6 +18091,7 @@ data = {
 	Extra: ["", "5", "", "5", ""],
 	Perfect: ["", "5", "", "5"],
 	Collection: ["", "5", "", "5"],
+	SeasonEvolution: ["", "5", "", "5"],
 },
 
 
@@ -18058,6 +18107,7 @@ data = {
 	Premiere: ["3", "5", "5", ""],
 	Perfect: ["3", "5", "5", ""],
 	Collection: ["3", "5", "5", ""],
+	SeasonEvolution: ["4", "5", "5", ""],
 },
 "03__Tell_Me":
 {
@@ -18073,6 +18123,7 @@ data = {
 	Extra: ["", "4", "", "", ""],
 	Perfect: ["", "4", "", ""],
 	Collection: ["", "4", "", ""],
+	SeasonEvolution: ["", "4", "", ""],
 },
 "03__OK_OK":
 {
@@ -18085,6 +18136,7 @@ data = {
 	Premiere: ["3", "", "", "5"],
 	Perfect: ["3", "", "", "5"],
 	Collection: ["3", "", "", "5"],
+	SeasonEvolution: ["3", "", "", "5"],
 },
 "03__OBG_Diva_Remix":
 {
@@ -18094,6 +18146,7 @@ data = {
 
 	Perfect: ["", "", "", "", "4", "4", ""],
 	Collection: ["", "", "", "", "4", "4", ""],
+	SeasonEvolution: ["", "", "", "", "4", "4", ""],
 },
 
 
@@ -18105,6 +18158,7 @@ data = {
 
 	Perfect: ["", "", "", "", "4", "4", ""],
 	Collection: ["", "", "", "", "4", "4", ""],
+	SeasonEvolution: ["", "", "", "", "5", "4", ""],
 },
 # 324	Remix: 3-3 (BanYa Hip-Hop Remix)	BanYa
 "03__Park_Jin_Young_Remix":
@@ -18116,6 +18170,7 @@ data = {
 	Extra: ["", "", "", "", "", "6", "6"],
 	Perfect: ["", "", "", "", "6", "6", ""],
 	Collection: ["", "", "", "", "6", "6", ""],
+	SeasonEvolution: ["", "", "", "", "6", "6", ""],
 },
 # 326	Remix: 3-5 (Novasonic Remix)	Novasonic
 # 327	Remix: 3-7 (BanYa Hard Mix/C44 Remix)	BanYa
@@ -18239,6 +18294,7 @@ data = {
 	Extra: ["", "", "", "", "", "3", "3"],
 	Perfect: ["", "8", "", "7", "", "", "", "", "4", "5", "5"],
 	Collection: ["", "8", "5", "7"],
+	SeasonEvolution: ["", "8", "8", "8"],
 },
 
 
@@ -18713,6 +18769,7 @@ data = {
 	Extra: ["3", "5", "", "5", ""],
 	Perfect: ["3", "5", "", "7", "", "", "", "", "4", "", "4"],
 	Collection: ["3", "5", "", "5"],
+	SeasonEvolution: ["3", "5", "", "5"],
 },
 
 
