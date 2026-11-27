@@ -61,6 +61,8 @@ Perfect = 'Perfect'
 Collection = 'Collection'
 # Season Evolution uses the Collection slot order.
 SeasonEvolution = 'SeasonEvolution'
+# 3rd O.B.G. (3.04): Easy, Hard, Crazy, Double; optional Remix S/D/C.
+OBG = 'OBG'
 First = '1st'
 
 KPOP = 'KPOP'
@@ -14313,6 +14315,7 @@ data = {
 	Perfect: ["", "", "", "", "6", "6", "6"],
 	Collection: ["", "", "", "", "6", "6", ""],
 	SeasonEvolution: ["", "", "", "", "7", "6", ""],
+	OBG: ["", "", "", "", "6", "6", "6"],
 },
 
 
@@ -14813,6 +14816,7 @@ data = {
 	Perfect: ["", "", "", "", "6", "6", ""],
 	Collection: ["", "", "", "", "6", "6", ""],
 	SeasonEvolution: ["", "", "", "", "6", "6", ""],
+	OBG: ["", "", "", "", "6", "6", ""],
 },
 
 
@@ -14844,6 +14848,7 @@ data = {
 	Perfect: ["", "", "", "", "6", "6", "6"],
 	Collection: ["", "", "", "", "6", "6", "6"],
 	SeasonEvolution: ["", "", "", "", "7", "6", "6"],
+	OBG: ["", "", "", "", "6", "6", "6"],
 },
 
 
@@ -14885,6 +14890,7 @@ data = {
 	Perfect: ["", "", "", "", "5", "5", ""],
 	Collection: ["", "", "", "", "5", "5", ""],
 	SeasonEvolution: ["", "", "", "", "5", "5", ""],
+	OBG: ["", "", "", "", "5", "5", ""],
 },
 
 
@@ -17677,6 +17683,7 @@ data = {
 	Perfect: ["", "6", "6", "6"],
 	Collection: ["", "6", "6", "6"],
 	SeasonEvolution: ["", "6", "6", "6"],
+	OBG: ["", "6", "6", "6"],
 },
 
 
@@ -17711,6 +17718,7 @@ data = {
 	Perfect: ["", "6", "6", "6"],
 	Collection: ["", "6", "6", "6"],
 	SeasonEvolution: ["", "6", "6", "7"],
+	OBG: ["", "6", "6", "6"],
 },
 
 
@@ -17745,6 +17753,7 @@ data = {
 	Perfect: ["", "7", "7", "7"],
 	Collection: ["", "7", "7", "7"],
 	SeasonEvolution: ["", "7", "7", "7"],
+	OBG: ["", "7", "7", "7"],
 },
 
 
@@ -17769,6 +17778,7 @@ data = {
 	Perfect: ["3", "", "", ""],
 	Collection: ["3", "", "", ""],
 	SeasonEvolution: ["3", "", "", ""],
+	OBG: ["3", "", "", ""],
 },
 
 
@@ -17790,6 +17800,7 @@ data = {
 	Perfect: ["", "6", "6", ""],
 	Collection: ["", "6", "6", ""],
 	SeasonEvolution: ["", "6", "6", ""],
+	OBG: ["", "6", "6", ""],
 		# S13-XX - https:#www.youtube.com/watch?v=3VqEZxOfSdo
 },
 
@@ -17819,6 +17830,7 @@ data = {
 	Perfect: ["1", "4", "", "3"],
 	Collection: ["1", "4", "", "3"],
 	SeasonEvolution: ["1", "4", "", "3"],
+	OBG: ["1", "4", "", "3"],
 },
 
 
@@ -17844,6 +17856,7 @@ data = {
 	Perfect: ["2", "3", "", "4"],
 	Collection: ["2", "3", "", "4"],
 	SeasonEvolution: ["2", "3", "", "4"],
+	OBG: ["2", "3", "", "4"],
 },
 
 
@@ -17871,6 +17884,7 @@ data = {
 	Perfect: ["2", "", "", "3"],
 	Collection: ["2", "", "", "3"],
 	SeasonEvolution: ["2", "", "", "3"],
+	OBG: ["2", "", "", "3"],
 },
 
 
@@ -17896,6 +17910,7 @@ data = {
 	Perfect: ["", "4", "", "4"],
 	Collection: ["", "4", "", "4"],
 	SeasonEvolution: ["", "4", "", "4"],
+	OBG: ["", "4", "", "4"],
 },
 
 
@@ -17927,6 +17942,7 @@ data = {
 	Perfect: ["", "8", "8", "8"],
 	Collection: ["", "8", "8", "8"],
 	SeasonEvolution: ["", "8", "8", "8"],
+	OBG: ["", "8", "8", "8"],
 },
 
 
@@ -17953,6 +17969,7 @@ data = {
 	Perfect: ["", "4", "", ""],
 	Collection: ["", "4", "", ""],
 	SeasonEvolution: ["", "4", "", ""],
+	OBG: ["", "4", "", ""],
 },
 
 
@@ -17982,6 +17999,7 @@ data = {
 	Perfect: ["1", "", "", "4"],
 	Collection: ["1", "", "", "4"],
 	SeasonEvolution: ["1", "", "", "4"],
+	OBG: ["1", "", "", "4"],
 },
 
 
@@ -18002,6 +18020,7 @@ data = {
 	Perfect: ["2", "3", "", "4"],
 	Collection: ["2", "3", "", "4"],
 	SeasonEvolution: ["2", "3", "", "4"],
+	OBG: ["2", "3", "", "4"],
 },
 
 
@@ -18016,6 +18035,7 @@ data = {
 	Perfect: ["2", "", "", "5"],
 	Collection: ["2", "", "", "5"],
 	SeasonEvolution: ["2", "", "", "5"],
+	OBG: ["2", "", "", "5"],
 },
 
 
@@ -18033,6 +18053,7 @@ data = {
 	Perfect: ["3", "5", "", ""],
 	Collection: ["3", "5", "", ""],
 	SeasonEvolution: ["3", "5", "", ""],
+	OBG: ["3", "5", "", ""],
 },
 
 
@@ -18048,6 +18069,7 @@ data = {
 	Perfect: ["", "5", "5", "6"],
 	Collection: ["", "5", "5", "6"],
 	SeasonEvolution: ["", "5", "5", "6"],
+	OBG: ["", "5", "5", "5"],
 },
 
 
@@ -18063,6 +18085,7 @@ data = {
 	Perfect: ["3", "", "", "4"],
 	Collection: ["3", "", "", "4"],
 	SeasonEvolution: ["3", "", "", "4"],
+	OBG: ["3", "", "", "4"],
 },
 
 
@@ -18092,6 +18115,7 @@ data = {
 	Perfect: ["", "5", "", "5"],
 	Collection: ["", "5", "", "5"],
 	SeasonEvolution: ["", "5", "", "5"],
+	OBG: ["", "5", "", "5"],
 },
 
 
@@ -18108,6 +18132,7 @@ data = {
 	Perfect: ["3", "5", "5", ""],
 	Collection: ["3", "5", "5", ""],
 	SeasonEvolution: ["4", "5", "5", ""],
+	OBG: ["3", "5", "5", ""],
 },
 "03__Tell_Me":
 {
@@ -18124,6 +18149,7 @@ data = {
 	Perfect: ["", "4", "", ""],
 	Collection: ["", "4", "", ""],
 	SeasonEvolution: ["", "4", "", ""],
+	OBG: ["", "4", "", ""],
 },
 "03__OK_OK":
 {
@@ -18137,6 +18163,7 @@ data = {
 	Perfect: ["3", "", "", "5"],
 	Collection: ["3", "", "", "5"],
 	SeasonEvolution: ["3", "", "", "5"],
+	OBG: ["3", "", "", "5"],
 },
 "03__OBG_Diva_Remix":
 {
@@ -18147,6 +18174,7 @@ data = {
 	Perfect: ["", "", "", "", "4", "4", ""],
 	Collection: ["", "", "", "", "4", "4", ""],
 	SeasonEvolution: ["", "", "", "", "4", "4", ""],
+	OBG: ["", "", "", "", "4", "4", ""],
 },
 
 
@@ -18159,6 +18187,7 @@ data = {
 	Perfect: ["", "", "", "", "4", "4", ""],
 	Collection: ["", "", "", "", "4", "4", ""],
 	SeasonEvolution: ["", "", "", "", "5", "4", ""],
+	OBG: ["", "", "", "", "4", "4", ""],
 },
 # 324	Remix: 3-3 (BanYa Hip-Hop Remix)	BanYa
 "03__Park_Jin_Young_Remix":
@@ -18171,6 +18200,7 @@ data = {
 	Perfect: ["", "", "", "", "6", "6", ""],
 	Collection: ["", "", "", "", "6", "6", ""],
 	SeasonEvolution: ["", "", "", "", "6", "6", ""],
+	OBG: ["", "", "", "", "6", "6", ""],
 },
 # 326	Remix: 3-5 (Novasonic Remix)	Novasonic
 # 327	Remix: 3-7 (BanYa Hard Mix/C44 Remix)	BanYa
@@ -18295,6 +18325,7 @@ data = {
 	Perfect: ["", "8", "", "7", "", "", "", "", "4", "5", "5"],
 	Collection: ["", "8", "5", "7"],
 	SeasonEvolution: ["", "8", "8", "8"],
+	OBG: ["", "8", "8", "8"],
 },
 
 
@@ -18770,6 +18801,7 @@ data = {
 	Perfect: ["3", "5", "", "7", "", "", "", "", "4", "", "4"],
 	Collection: ["3", "5", "", "5"],
 	SeasonEvolution: ["3", "5", "", "5"],
+	OBG: ["3", "5", "", "5"],
 },
 
 
