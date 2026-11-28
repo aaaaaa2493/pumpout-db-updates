@@ -10388,7 +10388,7 @@ data = {
 	arcadeID: "1156",
 	pumpoutID: 729,
 
-	Infinity: "@1.10 S11.lock S18.lock S20.lock D13.lock D17.lock D22.lock",  # Clear Demon Summoning; S18 is Quest World only.
+	Infinity: "@1.10 S11.lock S18.lock S20.lock D13.lock D17.lock D22.lock",
 },
 
 
