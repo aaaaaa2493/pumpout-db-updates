@@ -27,6 +27,8 @@ Prime = 'Prime'
 Fiesta2 = 'Fiesta2'
 FiestaEX = 'FiestaEX'
 Fiesta = 'Fiesta'
+# Infinity has its own patch history; R denotes Routine, and H denotes Half-Double.
+Infinity = 'Infinity'
 NXA = 'NXA'
 NXA_ = 'NXA_'
 NX2 = 'NX2'
@@ -9293,7 +9295,16 @@ data = {
 },
 
 
-# 1204	Anubis	Banzai
+"12__Anubis":
+{
+	title: "Anubis", artist: "Banzai", channel: WORLD, bpm: "110", fromMix: "Infinity",
+	arcadeID: "1204",
+	pumpoutID: 539,
+
+	Infinity: "S1 S3 S7 S14 D6 D14 H11 R13  @1.10 D18",
+},
+
+
 # 1205	Exotica	Banzai
 
 
@@ -9309,7 +9320,14 @@ data = {
 },
 
 
-# 1207	Dawgs in Da House	CanBlaster
+"12__Dawgs_In_Da_House":
+{
+	title: "Dawgs In Da House", artist: "CanBlaster (Miami Style)", channel: WORLD, bpm: "158", fromMix: "Infinity",
+	arcadeID: "1207",
+	pumpoutID: 559,
+
+	Infinity: "S2 S5 S8 S17 D5 D13 R14",
+},
 
 
 "12__Switchback":
@@ -9367,8 +9385,24 @@ data = {
 },
 
 
-# 1213	Hell Flame	Diclonius Kid
-# 1215	Rave Until the Night is Over (Cyber Trance Mix)	DM Ashura
+"12__Hell_Flame":
+{
+	title: "Hell Flame", artist: "Diclonius Kid", channel: WORLD, bpm: "172", fromMix: "Infinity",
+	arcadeID: "1213",
+	pumpoutID: 564,
+
+	Infinity: "S2 S6 S9 S17 D8 D18 R22",
+},
+
+
+"12__Rave_Until_The_Night_Is_Over_Cyber_Trance_Mix":
+{
+	title: "Rave Until the Night Is Over (Cyber Trance Mix)", artist: "DM Ashura feat. MC Jay & Veronica", channel: WORLD, bpm: "148", fromMix: "Infinity",
+	arcadeID: "1215",
+	pumpoutID: 571,
+
+	Infinity: "S3 S6 S9 S14 D11 D15 R16",
+},
 
 
 "12__Rippin_It_Up":
@@ -9446,7 +9480,14 @@ data = {
 },
 
 
-# 1227	Deadbeat Boyfriend	Lucky Princess - pumpout 858
+"12__Deadbeat_Boyfriend":
+{
+	title: "Deadbeat Boyfriend", artist: "Lucky Princess", channel: WORLD, bpm: "160", fromMix: "FiestaEX",
+	arcadeID: "1227",
+	pumpoutID: 858,
+
+	FiestaEX: "@1.50 S3 S5 S9  @1.51 --",
+},
 
 
 "12__Dream_to_Nightmare":
@@ -9465,7 +9506,14 @@ data = {
 },
 
 
-# 1229	Coalesce	On Slot
+"12__Coalesce":
+{
+	title: "Coalesce", artist: "On Slot", channel: WORLD, bpm: "137", fromMix: "Infinity",
+	arcadeID: "1229",
+	pumpoutID: 556,
+
+	Infinity: "S2 S5 S10 S14 D9 D15 H12 R10",
+},
 
 
 "12__Rainspark":
@@ -9480,9 +9528,34 @@ data = {
 },
 
 
-# 1232	Crowdpleaser (Drop the Mic Mix)	SGX
-# 1233	Right Back Up	SGX ft. Navi
-# 1234	Summer -Speedy Mix-	Smiley
+"12__Crowdpleaser_Drop_The_Mic_Mix":
+{
+	title: "Crowdpleaser (Drop the Mic Mix)", artist: "SGX", channel: WORLD, bpm: "136", fromMix: "Infinity",
+	arcadeID: "1232",
+	pumpoutID: 558,
+
+	Infinity: "S2 S4 S8 S16 D5 D18",
+},
+
+
+"12__Right_Back_Up":
+{
+	title: "Right Back Up", artist: "SGX feat. Navi", channel: WORLD, bpm: "117", fromMix: "Infinity",
+	arcadeID: "1233",
+	pumpoutID: 572,
+
+	Infinity: "S2 S9 S13 S15 D12 D20",
+},
+
+
+"12__Summer_Speedy_Mix":
+{
+	title: "Summer (Speedy Mix)", artist: "Smiley", channel: WORLD, bpm: "185", fromMix: "Infinity",
+	arcadeID: "1234",
+	pumpoutID: 704,
+
+	Infinity: "@1.10 S2 S5 S11 S15 S20 S22.lock D12 D21 D22 H21",  # S22: Get B or higher on JQTrain.
+},
 
 
 "12__Utopia":
@@ -10309,7 +10382,16 @@ data = {
 
 
 # 1155	Last Farewell (Alternate Ver.)	Big Bang
-# 1156	Says	Doin
+"11__Says":
+{
+	title: "Says", artist: "Doin", channel: ORIGINAL, bpm: "155", fromMix: "Infinity",
+	arcadeID: "1156",
+	pumpoutID: 729,
+
+	Infinity: "@1.10 S11.lock S18.lock S20.lock D13.lock D17.lock D22.lock",  # Clear Demon Summoning; S18 is Quest World only.
+},
+
+
 # 1157	Energy (Alernate Ver.)	Mighty Mouth
 # 1158	Smells Like a Chocolate	Vospi - from ph-online, wtf, we have this track with id 1127
 
@@ -15779,7 +15861,6 @@ data = {
 
 	Extra: ["", "", "", "", "", "6", "6"],
 },
-# 928	Remix: 9-5 (FAE1/Chicken Wing Remix)	BanYa
 
 
 
@@ -16995,14 +17076,6 @@ data = {
 
 	Premiere: ["2", "5", "", "5"],
 },
-# 607	A Cerca	Skank
-# 608	De Volta ao Planeta	Jota Quest
-# 609	Pensamento	Cidade Negra
-# 610	Popozuda Rock 'n Roll	De Falla
-# 611	Rebola Na Boa	Mr. Jam
-# 612	Sempre Assim	Jota Quest
-# 613	Uma Bomba	Braga Boys
-# 614	Vaquiero Bom Demais	Limão Com Mel
 
 
 
@@ -17653,7 +17726,6 @@ data = {
 	Collection: ["", "", "", "", "5", "5", ""],
 	SeasonEvolution: ["", "", "", "", "7", "6", ""],
 },
-# 417	Space Fantasy	E-paksa - it is in list as 517
 
 
 
@@ -18196,7 +18268,6 @@ data = {
 	SeasonEvolution: ["", "", "", "", "5", "4", ""],
 	OBG: ["", "", "", "", "4", "4", ""],
 },
-# 324	Remix: 3-3 (BanYa Hip-Hop Remix)	BanYa
 "03__Park_Jin_Young_Remix":
 {
 	title: "Park Jin Young Remix", artist: "Park Jin Young", channel: KPOP, bpm: "116.5", duration: REMIX, fromMix: "OBG",
@@ -18209,8 +18280,6 @@ data = {
 	SeasonEvolution: ["", "", "", "", "6", "6", ""],
 	OBG: ["", "", "", "", "6", "6", ""],
 },
-# 326	Remix: 3-5 (Novasonic Remix)	Novasonic
-# 327	Remix: 3-7 (BanYa Hard Mix/C44 Remix)	BanYa
 
 
 
@@ -18565,7 +18634,6 @@ data = {
 	Collection: ["", "", "", "", "4", "4", ""],
 	Second: ["", "", "", "", "5", "5", ""],
 },
-# 221	Remix: 2-3 (Drunken Family Remix)	Drunken Tiger & Honey Family
 "02__SM_Town_Remix":
 {
 	title: "SM Town Remix", artist: "H.O.T./S.E.S.", channel: KPOP, bpm: "98", duration: REMIX, fromMix: "2nd",
@@ -18598,7 +18666,6 @@ data = {
 },
 
 
-# 225	Remix: 2-7 (2nd Hidden Remix)	Clon & Sechskies
 
 
 
@@ -18927,7 +18994,6 @@ data = {
 	Collection: ["", "", "", "", "6", "", ""],
 	First: ["", "", "", "", "7", "", ""],
 },
-# 119	Remix: 1-4 (Turbo Remix)	Turbo
 # 120	Remix: Battle 1 - HipHop	BanYa
 # 121	Remix: Battle 2 - Disco	BanYa
 # 122	Remix: Battle 3 - Techno	BanYa
