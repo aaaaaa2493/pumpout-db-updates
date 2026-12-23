@@ -1,41 +1,59 @@
-1) Title : I DONT CARE
-  Artist : Baby DONT Cry
-  BPM : 165
+1) Title : I Did It
+  Artist : AxMxP
+  BPM : 129
   Category : K-POP
-  Step charts : S2, S4, S7, S10, S16, S18, S21, D6, D14, D19, D23, CO-OP (X2)
+  Step charts : S2, S4, S7, S16, S18, S22, D10, D17, D21, D24
 
-2) Title : Storm Chaser
-  Artist : r300k
-  BPM : 123.45
+2) Title : BUBBLE GUM
+  Artist : Kep1er
+  BPM : 129
+  Category : K-POP
+  Step charts : S1, S3, S5, S9, S14, S17, S19, D6, D15, D18, D22
+
+3) Title : Embrace of Zephyr (Premium Mode Exclusive)
+  Artist : Essbee
+  BPM : 230
   Category : ORIGINAL
-  Step charts : S7, S10, S15, S18, S22, D11, D16, D20, D24
+  Step charts : S14, S18, S21, S24, D17, D21, D24, D26
 
-3) Title : ::POINT_NEMO:: (*Premium Mode Exclusive)
-  Artist : xi
-  BPM : 100~440
+4) Title : Fantasia Sonata Revenge
+  Artist : PYKAMIA
+  BPM : 200
   Category : ORIGINAL
-  Step charts : S15, S17, S21, S23, D19, D23, D26
+  Step charts : S12, S15, S17, S20, S22, D14, D17, D21, D24
 
-4) Title : Passacaglia II
-  Artist : SYNTHWULF
-  BPM : 170~400
-  Category : ORIGINAL
-  Step charts : S13, S16, S19, S22, D16, D20, D24
-
-5) Title : ELEVATE
-  Artist : Jorts
-  BPM : 174
-  Category : ORIGINAL
-  Step charts : S4, S7, S11, S16, S18, S21, D13, D18, D20, D23
-
-6) Title : ULTRA SYNERGY MATRIX
-  Artist : Tanchiky
-  BPM : 160
+5) Title : Save Yourself
+  Artist : litmus* ft. Miori Celesta
+  BPM : 97
   Category : WORLD MUSIC
-  Step charts : S4, S7, S10, S16, S18, S21, D15, D20, D23
+  Step charts : S4, S7, S11, S14, S17, S20, S22, D14, D18, D21, D24
 
-7) Title : Bamboo
-  Artist : RISH feat.Choko
-  BPM : 5~315
+6) Title : Umikaze Moment
+  Artist : *wakadori + saaa
+  BPM : 82.8571~145
   Category : WORLD MUSIC
-  Step charts : S17, S19, S21, S23, D18, D22, D25
+  Step charts : S9, S12, S17, S21, D14, D18, D23
+
+7) Title : Onslaught (Premium Mode Exclusive)
+  Artist : USAO
+  BPM : 212
+  Category : XROSS
+  Step charts : S14, S17, S20, S22, S24, D21, D24, D27
+
+8) Title : futuristic clock
+  Artist : Ω (NAOKI underground)
+  BPM : 120~180
+  Category : XROSS
+  Step charts : S11, S15, S18, S21, S23, D13, D18, D23, D25
+
+9) Title : Skyfall
+  Artist : PIKASONIC & Tatsunoshin
+  BPM : 175
+  Category : XROSS
+  Step charts : S4, S7, S11, S16, S18, S20, D13, D19, D22, CO-OPx2
+
+10) Title : Shinonome
+  Artist : DJ Noriken
+  BPM : 175
+  Category : XROSS
+  Step charts : S12, S15, S18, S21, D14, D18, D23

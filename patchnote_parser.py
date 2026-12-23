@@ -15,7 +15,7 @@ STEAM_LINK_EXCLUSIVE_MARK = 'steam link exclusive track'
 
 MIX_ID = 18
 MIX_NAME = Phoenix2
-PATCH_VERSION = '1.03'
+PATCH_VERSION = '1.04'
 
 
 def convert_coop_format(text):

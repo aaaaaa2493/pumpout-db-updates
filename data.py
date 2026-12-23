@@ -367,6 +367,17 @@ STEPMAKERS = {
 	"Time wanderer": "CONRAD",
 	"Whitemare": "SUNNY",
 	"Eagle Strike": "GGWANG",
+
+	"I Did It": "NIMGO",
+	"BUBBLE GUM": "SUNNY",
+	"Embrace of Zephyr": "DIESEL",
+	"Fantasia Sonata Revenge": "CONRAD",
+	"Save Yourself": "refos",
+	"Umikaze Moment": "JUNARE",
+	"Onslaught": "CONRAD",
+	"futuristic clock": "CONRAD",
+	"Skyfall": "SUNNY",
+	"Shinonome": "GGWANG",
 }
 
 KOREAN_TITLES = {
@@ -615,11 +626,106 @@ KOREAN_TITLES = {
 	"Time wanderer": "타임 원더러",
 	"Whitemare": "화이트메어",
 	"Eagle Strike": "이글 스트라이크",
+
+	"I Did It": "아이 디드 잇",
+	"BUBBLE GUM": "버블 검",
+	"Embrace of Zephyr": "엠브레이스 오브 제퍼",
+	"Fantasia Sonata Revenge": "판타지아 소나타 리벤지",
+	"Save Yourself": "세이브 유어셀프",
+	"Umikaze Moment": "우미카제 모멘트",
+	"Onslaught": "온슬롯",
+	"futuristic clock": "퓨쳐리스틱 클락",
+	"Skyfall": "스카이폴",
+	"Shinonome": "시노노메",
 }
 
 
 data = {
 # \18 - Phoenix 2
+
+"18__I_Did_It":
+{
+	title: "I Did It", artist: "AxMxP", channel: KPOP, bpm: "129",
+	pumpoutID: "",
+
+	Phoenix2: "@1.04 S2 S4 S7 S16 S18 S22 D10 D17 D21 D24",
+},
+
+"18__BUBBLE_GUM":
+{
+	# The notice lists 129 BPM, but the song card and official chart videos show 119.
+	title: "BUBBLE GUM", artist: "Kep1er", channel: KPOP, bpm: "119",
+	pumpoutID: "",
+
+	Phoenix2: "@1.04 S1 S3 S5 S9 S14 S17 S19 D6 D15 D18 D22",
+},
+
+"18__Embrace_of_Zephyr":
+{
+	title: "Embrace of Zephyr", artist: "Essbee", channel: ORIGINAL, bpm: "230",
+	pumpoutID: "",
+	premiumModeExclusive: True,
+
+	Phoenix2: "@1.04 S14 S18 S21 S24 D17 D21 D24 D26",
+},
+
+"18__Fantasia_Sonata_Revenge":
+{
+	title: "Fantasia Sonata Revenge", artist: "PYKAMIA", channel: ORIGINAL, bpm: "200",
+	pumpoutID: "",
+
+	Phoenix2: "@1.04 S12 S15 S17 S20 S22 D14 D17 D21 D24",
+},
+
+"18__Save_Yourself":
+{
+	title: "Save Yourself", artist: "litmus* ft. Miori Celesta", channel: WORLD, bpm: "97",
+	pumpoutID: "",
+
+	Phoenix2: "@1.04 S4 S7 S11 S14 S17 S20 S22 D14 D18 D21 D24",
+},
+
+"18__Umikaze_Moment":
+{
+	title: "Umikaze Moment", artist: "*wakadori + saaa", channel: WORLD, bpm: "82.8571~145",
+	pumpoutID: "",
+
+	Phoenix2: "@1.04 S9 S12 S17 S21 D14 D18 D23",
+},
+
+"18__Onslaught":
+{
+	title: "Onslaught", artist: "USAO", channel: XROSS, bpm: "212",
+	pumpoutID: "",
+	premiumModeExclusive: True,
+
+	Phoenix2: "@1.04 S14 S17 S20 S22 S24 D21 D24 D27",
+},
+
+"18__futuristic_clock":
+{
+	title: "futuristic clock", artist: "Ω (NAOKI underground)", channel: XROSS, bpm: "120~180",
+	artists: [('', "Ω (NAOKI underground)")],
+	pumpoutID: "",
+
+	Phoenix2: "@1.04 S11 S15 S18 S21 S23 D13 D18 D23 D25",
+},
+
+"18__Skyfall":
+{
+	title: "Skyfall", artist: "PIKASONIC & Tatsunoshin", channel: XROSS, bpm: "175",
+	pumpoutID: "",
+
+	Phoenix2: "@1.04 S4 S7 S11 S16 S18 S20 D13 D19 D22 CoOp(x2)",
+},
+
+"18__Shinonome":
+{
+	title: "Shinonome", artist: "DJ Noriken", channel: XROSS, bpm: "175",
+	pumpoutID: "",
+
+	Phoenix2: "@1.04 S12 S15 S18 S21 D14 D18 D23",
+},
 
 "18__I_DONT_CARE":
 {
